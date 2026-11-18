@@ -13,6 +13,9 @@
   import { langgraphDiagrams } from '../data/langgraph-diagrams';
   import ImageLightbox from './ImageLightbox.svelte';
   import ProjectCta from './ProjectCta.svelte';
+  import GlossaryTerm from './GlossaryTerm.svelte';
+  import { annotateGlossary, type GlossaryEntry, type GlossaryPart } from '../services/glossaryTerms';
+  import glossary from '../data/glossary.json';
 
   let lightboxOpen = $state(false);
 
@@ -167,9 +170,37 @@
       : []
   );
 
+  // First-occurrence glossary annotation over body copy only (about paragraphs, features, FAQ
+  // answers) in document order; one `seen` set per render. See
+  // docs/contracts/product-page-glossary-tooltips.md.
+  const glossaryById = Object.fromEntries((glossary as GlossaryEntry[]).map((e) => [e.id, e]));
+  const tableSuffix = $derived(lang === 'pl' ? 'Pl' : lang === 'ru' ? 'Ru' : 'En');
+  const annotated = $derived.by(() => {
+    const seen = new Set<string>();
+    const g = glossary as GlossaryEntry[];
+    const run = (s: string): GlossaryPart[] => annotateGlossary(s, g, seen);
+    return {
+      paragraphs: detailedDescription ? detailedDescription.split('\n\n').map(run) : [],
+      features: features.map(run),
+      faq: faqItems.map((item) => ({ question: item.question, answer: run(item.answer) })),
+    };
+  });
+
   const productImage = $derived(productImages[productId]);
   const productImageDims = $derived(productImageDimensions[productId]);
 </script>
+
+{#snippet glossaryParts(parts: GlossaryPart[])}
+  {#each parts as part}
+    {#if part.termId}
+      <GlossaryTerm
+        termId={part.termId}
+        text={part.text}
+        definition={(glossaryById[part.termId] as any)['definition' + tableSuffix]}
+      />
+    {:else}{part.text}{/if}
+  {/each}
+{/snippet}
 
 {#if product}
 {@html productJsonLd}
@@ -290,8 +321,8 @@
       <section class="content-section" aria-labelledby="section-about">
         <h2 id="section-about" class="section-heading">{aboutLabel}</h2>
         {#if detailedDescription}
-          {#each detailedDescription.split('\n\n') as paragraph}
-            <p class="section-paragraph">{paragraph}</p>
+          {#each annotated.paragraphs as parts}
+            <p class="section-paragraph">{@render glossaryParts(parts)}</p>
           {/each}
         {/if}
 
@@ -310,8 +341,8 @@
         <section class="content-section" aria-labelledby="section-features">
           <h2 id="section-features" class="section-heading">{featuresLabel}</h2>
           <ul class="features-list" aria-label={featuresLabel}>
-            {#each features as feature}
-              <li class="feature-item">{feature}</li>
+            {#each annotated.features as parts}
+              <li class="feature-item">{@render glossaryParts(parts)}</li>
             {/each}
           </ul>
         </section>
@@ -334,9 +365,9 @@
         <section class="content-section" aria-labelledby="section-faq">
           <h2 id="section-faq" class="section-heading">{faqLabel}</h2>
           <dl class="faq-list">
-            {#each faqItems as item}
+            {#each annotated.faq as item}
               <dt class="faq-question">{item.question}</dt>
-              <dd class="faq-answer">{item.answer}</dd>
+              <dd class="faq-answer">{@render glossaryParts(item.answer)}</dd>
             {/each}
           </dl>
         </section>

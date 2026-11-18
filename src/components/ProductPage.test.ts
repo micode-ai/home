@@ -182,3 +182,15 @@ describe('ProductPage structured data', () => {
     }
   });
 });
+
+describe('ProductPage glossary tooltips', () => {
+  it('renders each glossary term at most once per page, with its tooltip in the DOM', () => {
+    languageStore.set('en');
+    const { container } = render(ProductPage, { props: { productId: 'legalka-kb' } });
+    const ids = Array.from(container.querySelectorAll('[role="tooltip"]')).map((e) => e.id);
+    expect(ids.length).toBeGreaterThan(0);
+    expect(new Set(ids).size).toBe(ids.length);
+    const badge = container.querySelector('.product-badge, .badge');
+    expect(badge?.querySelector('.glossary-term')).toBeNull();
+  });
+});
