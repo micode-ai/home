@@ -1,4 +1,5 @@
 <script lang="ts">
+  import AvailabilityStatus from './AvailabilityStatus.svelte';
   import { onMount } from 'svelte';
   import emailjs from '@emailjs/browser';
   import { languageStore } from '../stores/languageStore';
@@ -143,6 +144,7 @@
     <div class="contact-form">
       <h2 id="contact-title" class="contact-title">{t('contact.title', $languageStore)}</h2>
       <p class="response-promise">{t('contact.responsePromise', $languageStore)}</p>
+      <div class="contact-availability"><AvailabilityStatus placement="contact" /></div>
 
       {#if isSubmitted}
         <div class="success-message" role="alert" aria-live="polite">
@@ -343,6 +345,12 @@
   .success-dismiss:focus-visible {
     outline: 2px solid #065f46;
     outline-offset: 2px;
+  }
+
+  .contact-availability {
+    display: flex;
+    justify-content: center;
+    margin: -0.5rem 0 1.25rem 0;
   }
 
   .response-promise {

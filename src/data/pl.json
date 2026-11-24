@@ -23,7 +23,13 @@
     "empty": "Brak wyników.",
     "close": "Zamknij wyszukiwanie"
   },
-  "hero": {
+  "availability": {
+        "label": "Dostępność",
+        "available": "Dostępni dla nowych projektów",
+        "limited": "Ograniczona dostępność na nowe projekty",
+        "booked": "Przyjmujemy nowe projekty od {date}"
+    },
+    "hero": {
     "headline": "MiCode — budujemy systemy enterprise z integracjami AI",
     "subheadline": "18 lat doświadczenia w IT — Gdańsk, Polska. Java, Angular, rozwiązania AI.",
     "cta": "Skontaktuj się z nami",

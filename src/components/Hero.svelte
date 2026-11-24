@@ -1,6 +1,7 @@
 <script lang="ts">
   import { languageStore } from '../stores/languageStore';
   import { t } from '../services/i18n';
+  import AvailabilityStatus from './AvailabilityStatus.svelte';
   import { track } from '../services/tracking';
 
   const headline = $derived(t('hero.headline', $languageStore));
@@ -47,6 +48,7 @@
           <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
         </svg>
       </button>
+      <div class="hero-availability"><AvailabilityStatus placement="hero" /></div>
     </div>
   </div>
 </section>
