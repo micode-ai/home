@@ -250,6 +250,7 @@ async function run() {
   const { renderPage: renderArticle } = await import('../dist-ssr/article.js');
   const { renderPage: renderPrivacyPolicy } = await import('../dist-ssr/privacyPolicy.js');
   const { renderPage: renderPress } = await import('../dist-ssr/press.js');
+  const { renderPage: renderDreamingLog } = await import('../dist-ssr/dreamingLog.js');
   const { renderPage: renderIndustry } = await import('../dist-ssr/industry.js');
   const { renderPage: renderGlossary } = await import('../dist-ssr/glossary.js');
 
@@ -377,6 +378,17 @@ async function run() {
       jsonLdFor: (l) => (l === 'pl' ? undefined : webPageJsonLd(t('press.title', l))),
       metaFor: (l) =>
         l === 'pl' ? null : { title: `${t('press.title', l)} — MiCode`, description: t('press.metaDesc', l) },
+    },
+    {
+      distRoute: 'ai-dreaming/index.html',
+      urlPath: 'ai-dreaming/',
+      priority: '0.5',
+      changefreq: 'weekly',
+      lastmod: gitDate(['ai-dreaming', 'src/components/DreamingLogPage.svelte', 'src/data/dreaming-log.json']),
+      render: (l) => renderDreamingLog(l),
+      jsonLdFor: (l) => (l === 'pl' ? undefined : webPageJsonLd(t('dreaming.title', l))),
+      metaFor: (l) =>
+        l === 'pl' ? null : { title: `${t('dreaming.title', l)} — MiCode`, description: t('dreaming.metaDesc', l) },
     },
     ...industries.map((ind) => ({
       distRoute: `for/${ind.id}/index.html`,

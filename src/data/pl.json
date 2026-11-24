@@ -557,5 +557,21 @@
     "errors": {
       "choiceRequired": "Wybierz opcję"
     }
-  }
+  },
+    "dreaming": {
+        "title": "Jak MiCode ulepsza się samo — dziennik na żywo",
+        "metaDesc": "Dowód z naszego własnego repozytorium: ile pomysłów produktowych i pozycji długu technicznego przeskanował nocny zespół agentów AI i co z tego wdrożyliśmy.",
+        "intro": "W artykule „Prześpij się z tym” opisujemy zespoły agentów AI, które nocą przeglądają kod i zostawiają notatki do weryfikacji. Ta strona to dowód: ta sama pętla działa na tej stronie, a liczby poniżej odświeżają się przy każdym buildzie.",
+        "statsLabel": "Aktywność zespołu agentów",
+        "statIdeas": "zaproponowanych pomysłów produktowych",
+        "statShipped": "pomysłów wdrożonych na tej stronie",
+        "statDebt": "śledzonych pozycji długu technicznego",
+        "statPlans": "planów uruchomień agentów",
+        "lastActivity": "Ostatnia odnotowana aktywność",
+        "refreshed": "Strona odświeżona",
+        "shippedTitle": "Ostatnio wdrożone z propozycji agentów",
+        "policyTitle": "Co publikujemy",
+        "policy": "Tylko liczby i tytuły pomysłów, które już zostały wdrożone. Ustaleń o długu technicznym, pomysłów w toku i planów nie publikujemy w całości; każdą zmianę przegląda człowiek, zanim trafi na stronę.",
+        "backToPost": "Wróć do artykułu: Prześpij się z tym"
+    }
 }

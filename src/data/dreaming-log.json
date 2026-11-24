@@ -1,0 +1,50 @@
+{
+  "generatedAt": "2026-11-24T08:31:07.602Z",
+  "lastActivity": "2026-10-31",
+  "ideas": {
+    "total": 134,
+    "thisMonth": 0,
+    "byStatus": {
+      "approved": 14,
+      "dropped": 68,
+      "idea": 13,
+      "building": 29,
+      "shipped": 10
+    },
+    "featured": [
+      {
+        "title": "Add copy-to-clipboard buttons to NIP and REGON in the Company Info section",
+        "status": "shipped",
+        "date": "2026-09-14"
+      },
+      {
+        "title": "Downloadable one-page company profile PDF for procurement/forwarding",
+        "status": "shipped",
+        "date": "2026-08-28"
+      },
+      {
+        "title": "Show a reading-progress bar on long blog articles",
+        "status": "shipped",
+        "date": "2026-07-29"
+      },
+      {
+        "title": "Show live GitHub stars and npm downloads on the open-source community card",
+        "status": "shipped",
+        "date": "2026-07-26"
+      },
+      {
+        "title": "Show an estimated reading time on blog posts",
+        "status": "shipped",
+        "date": "2026-07-25"
+      }
+    ]
+  },
+  "techDebt": {
+    "total": 14,
+    "thisMonth": 0,
+    "closed": 9
+  },
+  "plans": {
+    "total": 114
+  }
+}

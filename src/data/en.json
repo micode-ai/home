@@ -571,5 +571,21 @@
         "errors": {
             "choiceRequired": "Please choose an option"
         }
+    },
+    "dreaming": {
+        "title": "How MiCode improves itself — live log",
+        "metaDesc": "Live evidence from our own repository: how many product ideas and tech-debt items our overnight AI agent team has scanned, and what shipped as a result.",
+        "intro": "In the article \"Sleep on it\" we describe AI agent teams that review a codebase overnight and leave reviewable notes. This page is the proof: the same loop runs on this very website, and the numbers below are regenerated at every build.",
+        "statsLabel": "Agent team activity",
+        "statIdeas": "product ideas proposed",
+        "statShipped": "ideas shipped to this site",
+        "statDebt": "tech-debt items tracked",
+        "statPlans": "agent run plans",
+        "lastActivity": "Last recorded activity",
+        "refreshed": "Page refreshed",
+        "shippedTitle": "Recently shipped from agent proposals",
+        "policyTitle": "What we publish",
+        "policy": "Only counts and the titles of ideas that already shipped. Tech-debt findings, in-progress ideas and plans are never published verbatim; a human reviews every change before it reaches the site.",
+        "backToPost": "Back to the article: Sleep on it"
     }
 }
