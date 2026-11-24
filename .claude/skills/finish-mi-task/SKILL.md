@@ -1,6 +1,7 @@
 ---
 name: finish-mi-task
 description: Use at the END of every coding task in this repo to file the MI-{N} GitHub issue and commit the work under it. Required even for small changes. Triggers when work is "done" — before stopping, before committing.
+commit_subject: '^MI-[0-9]+ '
 ---
 
 # Finishing an MI Task
