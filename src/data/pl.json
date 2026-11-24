@@ -606,5 +606,92 @@
         "policyTitle": "Co publikujemy",
         "policy": "Tylko liczby i tytuły pomysłów, które już zostały wdrożone. Ustaleń o długu technicznym, pomysłów w toku i planów nie publikujemy w całości; każdą zmianę przegląda człowiek, zanim trafi na stronę.",
         "backToPost": "Wróć do artykułu: Prześpij się z tym"
+    },
+  "brief": {
+    "title": "Zaplanuj projekt AI w 2 minuty",
+    "subtitle": "Odpowiedz na sześć krótkich pytań i otrzymaj gotowy brief do wysłania. Nie wiesz, od czego zacząć? Wybierz „Jeszcze nie wiem”.",
+    "step": "Krok {n} z {total}",
+    "back": "Wstecz",
+    "next": "Dalej",
+    "skip": "Pomiń",
+    "summary": "Twój brief",
+    "summaryHint": "Sprawdź go i wyślij do nas. Uzupełni formularz kontaktowy poniżej.",
+    "send": "Wyślij przez formularz",
+    "copy": "Kopiuj brief",
+    "copied": "Skopiowano",
+    "copyFailed": "Nie udało się skopiować",
+    "download": "Pobierz .txt",
+    "restart": "Zacznij od nowa",
+    "plainForm": "Wolisz napisać sam? Przejdź do zwykłego formularza",
+    "steps": {
+      "goal": {
+        "label": "Cel",
+        "question": "Co chcesz osiągnąć?",
+        "hint": "Wybierz najbliższą opcję.",
+        "options": {
+          "agent": "Agent AI wykonujący zadania za nas",
+          "automation": "Automatyzacja ręcznego procesu",
+          "chatbot": "Chatbot / wyszukiwanie w dokumentach",
+          "integration": "Połączenie AI z istniejącymi systemami",
+          "unsure": "Jeszcze nie wiem"
+        }
+      },
+      "process": {
+        "label": "Obecny proces",
+        "question": "Jak wygląda to dziś?",
+        "hint": "Opcjonalnie. Kilka zdań: kto to robi, jak często, co boli.",
+        "placeholder": "Np. obsługa odpowiada ręcznie na 100 maili dziennie..."
+      },
+      "data": {
+        "label": "Źródła danych",
+        "question": "Jakimi danymi dysponujesz?",
+        "hint": "Zaznacz wszystkie pasujące.",
+        "options": {
+          "documents": "Dokumenty / pliki",
+          "database": "Bazy danych",
+          "crm": "CRM / dane sprzedażowe",
+          "email": "Poczta / historia czatów",
+          "none": "Na razie nic"
+        }
+      },
+      "integrations": {
+        "label": "Integracje",
+        "question": "Z jakimi systemami ma się łączyć?",
+        "hint": "Opcjonalnie. Zaznacz wszystkie pasujące.",
+        "options": {
+          "crm": "CRM",
+          "erp": "ERP / księgowość",
+          "email": "Poczta / kalendarz",
+          "messengers": "Slack / Teams / WhatsApp",
+          "custom": "System własny lub wewnętrzny"
+        }
+      },
+      "timeline": {
+        "label": "Termin",
+        "question": "Kiedy potrzebujesz pierwszej wersji?",
+        "hint": "Wybierz jedną opcję.",
+        "options": {
+          "asap": "Jak najszybciej (do 1 miesiąca)",
+          "quarter": "W ciągu kwartału",
+          "halfYear": "W ciągu 6 miesięcy",
+          "flexible": "Elastycznie"
+        }
+      },
+      "budget": {
+        "label": "Przedział budżetu",
+        "question": "Jaki budżet masz na myśli?",
+        "hint": "Przybliżony przedział pomoże zaproponować realny zakres.",
+        "options": {
+          "under5k": "Poniżej 5 000 PLN",
+          "5to15k": "5 000-15 000 PLN",
+          "15to40k": "15 000-40 000 PLN",
+          "over40k": "Powyżej 40 000 PLN",
+          "unknown": "Nie wiem"
+        }
+      }
+    },
+    "text": {
+      "heading": "Brief projektu (zapytanie do MiCode)"
     }
+  }
 }

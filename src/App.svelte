@@ -13,6 +13,7 @@
   import Certificates from './components/Certificates.svelte';
   import Faq from './components/Faq.svelte';
   import ProcessTimeline from './components/ProcessTimeline.svelte';
+  import BriefBuilder from './components/BriefBuilder.svelte';
   import ContactForm from './components/ContactForm.svelte';
   import ProjectCta from './components/ProjectCta.svelte';
   import Footer from './components/Footer.svelte';
@@ -68,6 +69,9 @@
   -->
   <div class="calculator-band">
     <CostCalculator lang={$languageStore} />
+  </div>
+  <div class="calculator-band">
+    <BriefBuilder lang={$languageStore} />
   </div>
   <FounderProfile />
   <StatsStrip />

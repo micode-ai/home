@@ -620,5 +620,92 @@
         "policyTitle": "What we publish",
         "policy": "Only counts and the titles of ideas that already shipped. Tech-debt findings, in-progress ideas and plans are never published verbatim; a human reviews every change before it reaches the site.",
         "backToPost": "Back to the article: Sleep on it"
+    },
+    "brief": {
+        "title": "Plan your AI project in 2 minutes",
+        "subtitle": "Answer six short questions and get a ready-to-send brief. No idea where to start? That is fine: pick \"Not sure yet\".",
+        "step": "Step {n} of {total}",
+        "back": "Back",
+        "next": "Next",
+        "skip": "Skip",
+        "summary": "Your brief",
+        "summaryHint": "Check it, then send it to us. It will fill in the contact form below.",
+        "send": "Send via contact form",
+        "copy": "Copy brief",
+        "copied": "Copied",
+        "copyFailed": "Copy failed",
+        "download": "Download .txt",
+        "restart": "Start over",
+        "plainForm": "Prefer to write freely? Go to the plain contact form",
+        "steps": {
+            "goal": {
+                "label": "Goal",
+                "question": "What do you want to achieve?",
+                "hint": "Pick the closest option.",
+                "options": {
+                    "agent": "An AI agent that does tasks for us",
+                    "automation": "Automate a manual process",
+                    "chatbot": "Chatbot / search over our documents",
+                    "integration": "Connect AI to existing systems",
+                    "unsure": "Not sure yet"
+                }
+            },
+            "process": {
+                "label": "Current process",
+                "question": "How is it done today?",
+                "hint": "Optional. A few sentences: who does it, how often, what hurts.",
+                "placeholder": "E.g. support replies to 100 emails a day by hand..."
+            },
+            "data": {
+                "label": "Data sources",
+                "question": "What data is available?",
+                "hint": "Select all that apply.",
+                "options": {
+                    "documents": "Documents / files",
+                    "database": "Databases",
+                    "crm": "CRM / sales data",
+                    "email": "Email / chat history",
+                    "none": "Nothing yet"
+                }
+            },
+            "integrations": {
+                "label": "Integrations",
+                "question": "Which systems must it connect to?",
+                "hint": "Optional. Select all that apply.",
+                "options": {
+                    "crm": "CRM",
+                    "erp": "ERP / accounting",
+                    "email": "Email / calendar",
+                    "messengers": "Slack / Teams / WhatsApp",
+                    "custom": "Custom or internal system"
+                }
+            },
+            "timeline": {
+                "label": "Timeline",
+                "question": "When do you need a first version?",
+                "hint": "Pick one.",
+                "options": {
+                    "asap": "As soon as possible (up to 1 month)",
+                    "quarter": "Within a quarter",
+                    "halfYear": "Within 6 months",
+                    "flexible": "Flexible"
+                }
+            },
+            "budget": {
+                "label": "Budget band",
+                "question": "What budget range do you have in mind?",
+                "hint": "A rough band helps us propose a realistic scope.",
+                "options": {
+                    "under5k": "Under 5,000 PLN",
+                    "5to15k": "5,000-15,000 PLN",
+                    "15to40k": "15,000-40,000 PLN",
+                    "over40k": "Over 40,000 PLN",
+                    "unknown": "Not sure"
+                }
+            }
+        },
+        "text": {
+            "heading": "Project brief (MiCode inquiry)"
+        }
     }
 }

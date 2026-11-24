@@ -35,6 +35,17 @@
   // Prefills the message from a `msg` query param — how the cost calculator's "Discuss this
   // estimate" link hands its summary over. Read once, then stripped from the URL so a reload
   // doesn't reapply/duplicate it after the visitor has edited or cleared the message.
+  // The brief builder (same page) hands its summary over through this event.
+  function handlePrefillEvent(e: Event) {
+    const message = (e as CustomEvent<{ message?: string }>).detail?.message;
+    if (message) formData.message = message;
+  }
+
+  onMount(() => {
+    window.addEventListener('micode:prefill-message', handlePrefillEvent);
+    return () => window.removeEventListener('micode:prefill-message', handlePrefillEvent);
+  });
+
   onMount(() => {
     const params = new URLSearchParams(window.location.search);
     const msg = params.get('msg');

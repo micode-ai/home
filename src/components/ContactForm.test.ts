@@ -247,3 +247,13 @@ describe('ContactForm direct-email fallback', () => {
     expect(window.mktai).not.toHaveBeenCalled();
   });
 });
+
+describe('ContactForm brief prefill event', () => {
+  it('fills the message when the brief builder dispatches micode:prefill-message', async () => {
+    render(ContactForm);
+    window.dispatchEvent(new CustomEvent('micode:prefill-message', { detail: { message: 'Brief text' } }));
+    await waitFor(() => {
+      expect((screen.getByRole('textbox', { name: /Wiadomość/ }) as HTMLTextAreaElement).value).toBe('Brief text');
+    });
+  });
+});
