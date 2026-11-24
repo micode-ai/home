@@ -16,6 +16,8 @@
     { key: 'nav.products',   href: '/#products'   },
     { key: 'nav.calculator', href: '/#calculator' },
     { key: 'nav.contact',    href: '/#contact'    },
+    { key: 'nav.blog',       href: '/blog/'       },
+    { key: 'nav.glossary',   href: '/glossary/'   },
   ];
 
   let activeSection = $state('');
@@ -37,6 +39,8 @@
 
   function handleNavClick(e: MouseEvent, href: string) {
     closeMenu();
+    // Standalone pages (/blog/, /glossary/) navigate normally.
+    if (!href.startsWith('/#')) return;
     // The one nav link that leads to the form, so it counts as an entry point in the funnel.
     if (href === '/#contact') track('cta_click', { location: 'header' });
     // Only intercept for smooth-scroll when we're on the home page of any locale
@@ -120,7 +124,6 @@
           {t(link.key, $languageStore)}
         </a>
       {/each}
-      <a href={withLocale('/blog/', $languageStore)} class="nav-link">{t('nav.blog', $languageStore)}</a>
     </nav>
 
     <div class="header-right">
@@ -190,7 +193,6 @@
           {t(link.key, $languageStore)}
         </a>
       {/each}
-      <a href={withLocale('/blog/', $languageStore)} class="mobile-nav-link">{t('nav.blog', $languageStore)}</a>
       <!-- Language switcher at the bottom of mobile menu -->
       <div class="lang-mobile">
         <LanguageSwitcher />

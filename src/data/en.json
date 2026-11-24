@@ -10,7 +10,8 @@
         "contact": "Contact",
         "menu": "Open menu",
         "menuClose": "Close menu",
-        "blog": "Blog"
+        "blog": "Blog",
+        "glossary": "Glossary"
     },
     "search": {
         "trigger": "Search",
