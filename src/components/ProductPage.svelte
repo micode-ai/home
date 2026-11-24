@@ -13,6 +13,7 @@
   import { langgraphDiagrams } from '../data/langgraph-diagrams';
   import ImageLightbox from './ImageLightbox.svelte';
   import ProjectCta from './ProjectCta.svelte';
+  import PilotRequestForm from './PilotRequestForm.svelte';
   import GlossaryTerm from './GlossaryTerm.svelte';
   import { annotateGlossary, type GlossaryEntry, type GlossaryPart } from '../services/glossaryTerms';
   import glossary from '../data/glossary.json';
@@ -358,6 +359,8 @@
           />
         </section>
       {/if}
+
+      <PilotRequestForm {lang} {productId} productName={name} />
 
       <ProjectCta {lang} location="product" itemId={productId} subject={name} />
 

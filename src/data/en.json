@@ -543,5 +543,33 @@
             "ink": "Ink background",
             "slate": "Text slate"
         }
+    },
+    "pilot": {
+        "title": "Request a pilot of {name}",
+        "intro": "Answer three quick questions and we will propose a pilot scope. No full brief needed.",
+        "useCase": "Use case",
+        "teamSize": "Team size",
+        "start": "Desired start",
+        "note": "Anything else? (optional)",
+        "choose": "Choose…",
+        "useCases": {
+            "automation": "Process automation",
+            "assistant": "AI assistant for the team",
+            "integration": "Integration with our systems",
+            "evaluation": "Product evaluation",
+            "other": "Other"
+        },
+        "starts": {
+            "asap": "As soon as possible",
+            "month": "Within a month",
+            "quarter": "Within a quarter",
+            "exploring": "Just exploring"
+        },
+        "send": "Request a pilot",
+        "sending": "Sending…",
+        "success": "Thank you! We will get back to you with a pilot proposal shortly.",
+        "errors": {
+            "choiceRequired": "Please choose an option"
+        }
     }
 }

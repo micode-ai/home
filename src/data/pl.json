@@ -529,5 +529,33 @@
             "ink": "Granat tła",
             "slate": "Szary tekstu"
         }
+    },
+  "pilot": {
+    "title": "Zamów pilotaż {name}",
+    "intro": "Odpowiedz na trzy krótkie pytania, a zaproponujemy zakres pilotażu. Nie musisz pisać pełnego briefu.",
+    "useCase": "Zastosowanie",
+    "teamSize": "Wielkość zespołu",
+    "start": "Planowany start",
+    "note": "Coś jeszcze? (opcjonalnie)",
+    "choose": "Wybierz…",
+    "useCases": {
+      "automation": "Automatyzacja procesów",
+      "assistant": "Asystent AI dla zespołu",
+      "integration": "Integracja z naszymi systemami",
+      "evaluation": "Ocena produktu",
+      "other": "Inne"
+    },
+    "starts": {
+      "asap": "Jak najszybciej",
+      "month": "W ciągu miesiąca",
+      "quarter": "W ciągu kwartału",
+      "exploring": "Na razie się rozglądam"
+    },
+    "send": "Zamów pilotaż",
+    "sending": "Wysyłanie…",
+    "success": "Dziękujemy! Wkrótce wrócimy z propozycją pilotażu.",
+    "errors": {
+      "choiceRequired": "Wybierz opcję"
     }
+  }
 }
