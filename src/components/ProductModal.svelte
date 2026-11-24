@@ -19,6 +19,13 @@
     if (typeof document !== 'undefined') document.body.style.overflow = '';
   });
 
+  const faqItems = $derived(
+    (product.faq ?? []).map((item) => ({
+      question: t(item.questionKey, $languageStore),
+      answer: t(item.answerKey, $languageStore),
+    }))
+  );
+
   function handleKeydown(event: KeyboardEvent) {
     if (event.key === 'Escape') onClose();
   }
@@ -104,6 +111,18 @@
             {/each}
           </ul>
         </div>
+      {/if}
+
+      {#if faqItems.length > 0}
+        <section class="modal-faq" aria-labelledby="modal-faq-heading">
+          <h4 id="modal-faq-heading" class="modal-features-heading">{t('product.faq', $languageStore)}</h4>
+          <dl class="modal-faq-list">
+            {#each faqItems as item}
+              <dt class="modal-faq-question">{item.question}</dt>
+              <dd class="modal-faq-answer">{item.answer}</dd>
+            {/each}
+          </dl>
+        </section>
       {/if}
 
       {#if product.links && product.links.length > 0}
@@ -310,6 +329,33 @@
     height: 0.5rem;
     border-radius: 50%;
     background: var(--card-accent, var(--color-primary));
+  }
+
+  .modal-faq {
+    margin: 0 0 2rem 0;
+  }
+
+  .modal-faq-list {
+    margin: 0;
+  }
+
+  .modal-faq-question {
+    margin: 1rem 0 0.25rem 0;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    line-height: 1.5;
+  }
+
+  .modal-faq-question:first-child {
+    margin-top: 0;
+  }
+
+  .modal-faq-answer {
+    margin: 0;
+    font-size: 0.9375rem;
+    color: var(--color-text-secondary);
+    line-height: 1.6;
   }
 
   .modal-links {
