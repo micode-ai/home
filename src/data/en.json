@@ -336,7 +336,10 @@
     "glossary": {
         "title": "AI & tax glossary",
         "intro": "Short, plain-language definitions of the AI and tax terms used across the MiCode blog — no need to hunt through a specific article to find them.",
-        "fullDefinitionLink": "Full definition →"
+        "fullDefinitionLink": "Full definition →",
+        "searchLabel": "Search terms",
+        "searchPlaceholder": "Search the glossary",
+        "searchEmpty": "No terms match “{query}”."
     },
     "legal": {
         "cookieBanner": {

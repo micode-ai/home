@@ -322,7 +322,10 @@
   "glossary": {
     "title": "Słownik pojęć AI i podatkowych",
     "intro": "Krótkie, jasne definicje terminów AI i podatkowych używanych w blogu MiCode — bez konieczności szukania ich w konkretnym artykule.",
-    "fullDefinitionLink": "Pełna definicja →"
+    "fullDefinitionLink": "Pełna definicja →",
+    "searchLabel": "Szukaj terminu",
+    "searchPlaceholder": "Szukaj w słowniku",
+    "searchEmpty": "Brak terminów pasujących do „{query}”."
   },
   "legal": {
     "cookieBanner": {

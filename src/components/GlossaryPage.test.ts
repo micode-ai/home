@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeAll, beforeEach } from 'vitest';
-import { render, screen } from '@testing-library/svelte';
+import { render, screen, fireEvent } from '@testing-library/svelte';
 import { loadTranslations } from '../services/i18n';
 import { languageStore } from '../stores/languageStore';
 import glossary from '../data/glossary.json';
@@ -8,7 +8,7 @@ import GlossaryPage from './GlossaryPage.svelte';
 const dictionary = (glossaryTitle: string, glossaryIntro: string, backToMicode: string) => ({
   header: { companyName: 'MiCode Sp. z o.o.' },
   blog: { backToMicode },
-  glossary: { title: glossaryTitle, intro: glossaryIntro, fullDefinitionLink: 'Full definition →' },
+  glossary: { title: glossaryTitle, intro: glossaryIntro, fullDefinitionLink: 'Full definition →', searchLabel: 'Search terms', searchPlaceholder: 'Search', searchEmpty: 'No terms match “{query}”.' },
 });
 
 beforeAll(() => {
@@ -71,5 +71,22 @@ describe('GlossaryPage', () => {
     render(GlossaryPage);
     const link = screen.getByRole('link', { name: '← Powrót do MiCode' });
     expect(link.getAttribute('href')).toBe('/');
+  });
+
+  it('filters entries and quicknav chips as the user types', async () => {
+    const { container } = render(GlossaryPage);
+    await fireEvent.input(screen.getByRole('searchbox', { name: 'Search terms' }), { target: { value: 'rag' } });
+    expect(container.querySelector('#rag')).toBeTruthy();
+    expect(container.querySelectorAll('.glossary-entry').length).toBeLessThan(glossary.length);
+    expect(container.querySelectorAll('.glossary-quicknav a').length).toBe(
+      container.querySelectorAll('.glossary-entry').length
+    );
+  });
+
+  it('shows an empty-state message when nothing matches', async () => {
+    const { container } = render(GlossaryPage);
+    await fireEvent.input(screen.getByRole('searchbox'), { target: { value: 'qqqzzzxxx' } });
+    expect(container.querySelectorAll('.glossary-entry')).toHaveLength(0);
+    expect(screen.getByRole('status').textContent).toContain('qqqzzzxxx');
   });
 });
