@@ -353,6 +353,29 @@
       "close": "Zamknij"
     }
   },
+  "a11yToolbar": {
+    "title": "Narzędzia dostępności",
+    "trigger": "Narzędzia dostępności",
+    "increase": "Powiększ tekst",
+    "increaseAria": "Powiększ rozmiar tekstu",
+    "decrease": "Zmniejsz tekst",
+    "decreaseAria": "Zmniejsz rozmiar tekstu",
+    "grayscale": "Skala szarości",
+    "grayscaleAria": "Przełącz skalę szarości",
+    "highContrast": "Wysoki kontrast",
+    "highContrastAria": "Przełącz wysoki kontrast",
+    "negativeContrast": "Kontrast negatywowy",
+    "negativeContrastAria": "Przełącz kontrast negatywowy",
+    "lightBackground": "Jasne tło",
+    "lightBackgroundAria": "Przełącz jasne tło",
+    "darkModeAria": "Przełącz tryb ciemny",
+    "linksUnderline": "Podkreślenie linków",
+    "linksUnderlineAria": "Przełącz podkreślenie linków",
+    "readableFont": "Czytelna czcionka",
+    "readableFontAria": "Przełącz czytelną czcionkę",
+    "reset": "Resetuj",
+    "resetAria": "Zresetuj wszystkie ustawienia dostępności"
+  },
   "a11y": {
     "darkMode": {
       "label": "Tryb ciemny",

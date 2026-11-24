@@ -1,5 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import { languageStore } from '../stores/languageStore';
+  import { t } from '../services/i18n';
   import { getItem, setItem, removeItem } from '../services/storage';
 
   const STORAGE_KEY = 'a11y-settings';
@@ -113,7 +115,7 @@
     class="a11y-trigger"
     onclick={() => (open = !open)}
     aria-expanded={open}
-    aria-label="Accessibility tools"
+    aria-label={t('a11yToolbar.trigger', $languageStore)}
     aria-controls="a11y-panel"
     type="button"
   >
@@ -135,12 +137,12 @@
     id="a11y-panel"
     class="a11y-panel"
     role="dialog"
-    aria-label="Accessibility tools"
+    aria-label={t('a11yToolbar.trigger', $languageStore)}
     aria-modal="false"
     hidden={!open}
   >
     <div class="a11y-panel-header">
-      <span class="a11y-panel-title">Accessibility Tools</span>
+      <span class="a11y-panel-title">{t('a11yToolbar.title', $languageStore)}</span>
     </div>
 
     <ul class="a11y-options" role="list">
@@ -148,26 +150,26 @@
         <button
           class="a11y-option"
           onclick={increaseFont}
-          aria-label="Increase text size"
+          aria-label={t('a11yToolbar.increaseAria', $languageStore)}
           type="button"
         >
           <span class="a11y-icon" aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
           </span>
-          Increase Text
+          {t('a11yToolbar.increase', $languageStore)}
         </button>
       </li>
       <li>
         <button
           class="a11y-option"
           onclick={decreaseFont}
-          aria-label="Decrease text size"
+          aria-label={t('a11yToolbar.decreaseAria', $languageStore)}
           type="button"
         >
           <span class="a11y-icon" aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
           </span>
-          Decrease Text
+          {t('a11yToolbar.decrease', $languageStore)}
         </button>
       </li>
       <li>
@@ -175,14 +177,14 @@
           class="a11y-option"
           class:active={grayscale}
           onclick={() => (grayscale = !grayscale)}
-          aria-label="Toggle grayscale"
+          aria-label={t('a11yToolbar.grayscaleAria', $languageStore)}
           aria-pressed={grayscale}
           type="button"
         >
           <span class="a11y-icon" aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/></svg>
           </span>
-          Grayscale
+          {t('a11yToolbar.grayscale', $languageStore)}
         </button>
       </li>
       <li>
@@ -190,14 +192,14 @@
           class="a11y-option"
           class:active={highContrast}
           onclick={() => (highContrast = !highContrast)}
-          aria-label="Toggle high contrast"
+          aria-label={t('a11yToolbar.highContrastAria', $languageStore)}
           aria-pressed={highContrast}
           type="button"
         >
           <span class="a11y-icon" aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" fill="currentColor"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg>
           </span>
-          High Contrast
+          {t('a11yToolbar.highContrast', $languageStore)}
         </button>
       </li>
       <li>
@@ -205,14 +207,14 @@
           class="a11y-option"
           class:active={negativeContrast}
           onclick={() => (negativeContrast = !negativeContrast)}
-          aria-label="Toggle negative contrast"
+          aria-label={t('a11yToolbar.negativeContrastAria', $languageStore)}
           aria-pressed={negativeContrast}
           type="button"
         >
           <span class="a11y-icon" aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="9"/></svg>
           </span>
-          Negative Contrast
+          {t('a11yToolbar.negativeContrast', $languageStore)}
         </button>
       </li>
       <li>
@@ -220,14 +222,14 @@
           class="a11y-option"
           class:active={lightBackground}
           onclick={() => (lightBackground = !lightBackground)}
-          aria-label="Toggle light background"
+          aria-label={t('a11yToolbar.lightBackgroundAria', $languageStore)}
           aria-pressed={lightBackground}
           type="button"
         >
           <span class="a11y-icon" aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
           </span>
-          Light Background
+          {t('a11yToolbar.lightBackground', $languageStore)}
         </button>
       </li>
       <li>
@@ -235,14 +237,14 @@
           class="a11y-option"
           class:active={darkMode}
           onclick={() => (darkMode = !darkMode)}
-          aria-label="Toggle dark mode"
+          aria-label={t('a11yToolbar.darkModeAria', $languageStore)}
           aria-pressed={darkMode}
           type="button"
         >
           <span class="a11y-icon" aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
           </span>
-          Dark Mode
+          {t('a11y.darkMode.label', $languageStore)}
         </button>
       </li>
       <li>
@@ -250,14 +252,14 @@
           class="a11y-option"
           class:active={linksUnderline}
           onclick={() => (linksUnderline = !linksUnderline)}
-          aria-label="Toggle links underline"
+          aria-label={t('a11yToolbar.linksUnderlineAria', $languageStore)}
           aria-pressed={linksUnderline}
           type="button"
         >
           <span class="a11y-icon" aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
           </span>
-          Links Underline
+          {t('a11yToolbar.linksUnderline', $languageStore)}
         </button>
       </li>
       <li>
@@ -265,27 +267,27 @@
           class="a11y-option"
           class:active={readableFont}
           onclick={() => (readableFont = !readableFont)}
-          aria-label="Toggle readable font"
+          aria-label={t('a11yToolbar.readableFontAria', $languageStore)}
           aria-pressed={readableFont}
           type="button"
         >
           <span class="a11y-icon" aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
           </span>
-          Readable Font
+          {t('a11yToolbar.readableFont', $languageStore)}
         </button>
       </li>
       <li>
         <button
           class="a11y-option a11y-reset"
           onclick={reset}
-          aria-label="Reset all accessibility settings"
+          aria-label={t('a11yToolbar.resetAria', $languageStore)}
           type="button"
         >
           <span class="a11y-icon" aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.6"/></svg>
           </span>
-          Reset
+          {t('a11yToolbar.reset', $languageStore)}
         </button>
       </li>
     </ul>

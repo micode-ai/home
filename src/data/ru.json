@@ -353,6 +353,29 @@
       "close": "Закрыть"
     }
   },
+  "a11yToolbar": {
+    "title": "Инструменты доступности",
+    "trigger": "Инструменты доступности",
+    "increase": "Увеличить текст",
+    "increaseAria": "Увеличить размер текста",
+    "decrease": "Уменьшить текст",
+    "decreaseAria": "Уменьшить размер текста",
+    "grayscale": "Оттенки серого",
+    "grayscaleAria": "Переключить оттенки серого",
+    "highContrast": "Высокий контраст",
+    "highContrastAria": "Переключить высокий контраст",
+    "negativeContrast": "Негативный контраст",
+    "negativeContrastAria": "Переключить негативный контраст",
+    "lightBackground": "Светлый фон",
+    "lightBackgroundAria": "Переключить светлый фон",
+    "darkModeAria": "Переключить тёмный режим",
+    "linksUnderline": "Подчёркивание ссылок",
+    "linksUnderlineAria": "Переключить подчёркивание ссылок",
+    "readableFont": "Читаемый шрифт",
+    "readableFontAria": "Переключить читаемый шрифт",
+    "reset": "Сбросить",
+    "resetAria": "Сбросить все настройки доступности"
+  },
   "a11y": {
     "darkMode": {
       "label": "Тёмный режим",

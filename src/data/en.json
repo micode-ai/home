@@ -367,6 +367,29 @@
             "close": "Close"
         }
     },
+    "a11yToolbar": {
+      "title": "Accessibility Tools",
+      "trigger": "Accessibility tools",
+      "increase": "Increase Text",
+      "increaseAria": "Increase text size",
+      "decrease": "Decrease Text",
+      "decreaseAria": "Decrease text size",
+      "grayscale": "Grayscale",
+      "grayscaleAria": "Toggle grayscale",
+      "highContrast": "High Contrast",
+      "highContrastAria": "Toggle high contrast",
+      "negativeContrast": "Negative Contrast",
+      "negativeContrastAria": "Toggle negative contrast",
+      "lightBackground": "Light Background",
+      "lightBackgroundAria": "Toggle light background",
+      "darkModeAria": "Toggle dark mode",
+      "linksUnderline": "Links Underline",
+      "linksUnderlineAria": "Toggle links underline",
+      "readableFont": "Readable Font",
+      "readableFontAria": "Toggle readable font",
+      "reset": "Reset",
+      "resetAria": "Reset all accessibility settings"
+    },
     "a11y": {
         "darkMode": {
             "label": "Dark Mode",
