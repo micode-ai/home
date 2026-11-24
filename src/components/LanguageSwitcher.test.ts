@@ -36,6 +36,16 @@ describe('LanguageSwitcher tracking', () => {
     expect(assign).toHaveBeenCalledWith('/en/');
   });
 
+  it('keeps the query string and hash when switching language', async () => {
+    Object.defineProperty(window, 'location', {
+      configurable: true,
+      value: { ...realLocation, pathname: '/', search: '?agents=3&cur=PLN', hash: '#calculator', assign },
+    });
+    const { getByLabelText } = render(LanguageSwitcher);
+    await fireEvent.click(getByLabelText('Switch to EN'));
+    expect(assign).toHaveBeenCalledWith('/en/?agents=3&cur=PLN#calculator');
+  });
+
   it('sends nothing when the active language is picked again', async () => {
     const { getByLabelText } = render(LanguageSwitcher);
     await fireEvent.click(getByLabelText('Switch to PL'));

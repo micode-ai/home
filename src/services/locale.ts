@@ -27,6 +27,17 @@ export function localizedPath(pathname: string, lang: Language): string {
 }
 
 /**
+ * Like `localizedPath`, but keeps the query string and hash so in-page anchors
+ * and shareable state (e.g. calculator inputs) survive a language switch.
+ */
+export function localizedUrl(
+  loc: { pathname: string; search?: string; hash?: string },
+  lang: Language
+): string {
+  return localizedPath(loc.pathname, lang) + (loc.search ?? '') + (loc.hash ?? '');
+}
+
+/**
  * Prefix a root-relative internal link with the active locale so navigation
  * stays inside the same language tree. Polish has no prefix.
  *
