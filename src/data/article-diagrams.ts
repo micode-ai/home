@@ -2761,4 +2761,37 @@ export const articleDiagrams: Record<string, Record<Lang, string>> = {
   E->>B: GET /expenses/changes, X-Account-Id firmy
   B-->>E: pierwsza synchronizacja lustra firmy`,
   },
+
+  'support-chat-flow': {
+    ru: `flowchart TB
+  U["Пользователь пишет<br/>на своём языке"] --> API["Сервер: определить язык<br/>и перевести один раз"]
+  API --> DB[("Оригинал + перевод<br/>хранятся вместе")]
+  DB --> ADM["Админ-панель<br/>в реальном времени"]
+  DB --> TG["Отдельный Telegram-бот<br/>карточка: перевод + оригинал"]
+  ADM --> R["Разработчик отвечает<br/>на своём языке"]
+  TG -->|«Ответить» на карточку| R
+  R --> TR["Перевод на язык<br/>пользователя"]
+  TR --> PUSH["Пуш в приложении"]
+  PUSH -->|не прочитано| MAIL["Письмо на e-mail"]`,
+    en: `flowchart TB
+  U["User writes<br/>in their own language"] --> API["Server: detect the language<br/>and translate once"]
+  API --> DB[("Original + translation<br/>stored together")]
+  DB --> ADM["Admin dashboard<br/>live"]
+  DB --> TG["Dedicated Telegram bot<br/>card: translation + original"]
+  ADM --> R["Developer answers<br/>in their own language"]
+  TG -->|Reply to the card| R
+  R --> TR["Translated into<br/>the user's language"]
+  TR --> PUSH["Push in the app"]
+  PUSH -->|unread| MAIL["E-mail"]`,
+    pl: `flowchart TB
+  U["Użytkownik pisze<br/>w swoim języku"] --> API["Serwer: rozpoznaje język<br/>i tłumaczy raz"]
+  API --> DB[("Oryginał + tłumaczenie<br/>zapisane razem")]
+  DB --> ADM["Panel administracyjny<br/>na żywo"]
+  DB --> TG["Osobny bot Telegram<br/>karta: tłumaczenie + oryginał"]
+  ADM --> R["Programista odpowiada<br/>w swoim języku"]
+  TG -->|„Odpowiedz” na kartę| R
+  R --> TR["Tłumaczenie na język<br/>użytkownika"]
+  TR --> PUSH["Powiadomienie push"]
+  PUSH -->|nieprzeczytane| MAIL["E-mail"]`,
+  },
 };

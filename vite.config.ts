@@ -81,6 +81,7 @@ export default defineConfig({
                 aiTestCasesFromSourceCodeArticle: resolve(__dirname, "blog/ai-test-cases-from-source-code/index.html"),
                 aiBudgetPublicApiOauthAiAccountingArticle: resolve(__dirname, "blog/ai-budget-public-api-oauth-ai-accounting/index.html"),
                 aiBudgetMcpConnectorClaudeChatgptArticle: resolve(__dirname, "blog/ai-budget-mcp-connector-claude-chatgpt/index.html"),
+                aiBudgetSupportChatElevenLanguagesArticle: resolve(__dirname, "blog/ai-budget-support-chat-eleven-languages/index.html"),
             },
         },
     },
