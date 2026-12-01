@@ -82,6 +82,7 @@ export default defineConfig({
                 aiBudgetPublicApiOauthAiAccountingArticle: resolve(__dirname, "blog/ai-budget-public-api-oauth-ai-accounting/index.html"),
                 aiBudgetMcpConnectorClaudeChatgptArticle: resolve(__dirname, "blog/ai-budget-mcp-connector-claude-chatgpt/index.html"),
                 aiBudgetSupportChatElevenLanguagesArticle: resolve(__dirname, "blog/ai-budget-support-chat-eleven-languages/index.html"),
+                aiBudgetChatChartsModelNeverSeesAmountsArticle: resolve(__dirname, "blog/ai-budget-chat-charts-model-never-sees-amounts/index.html"),
             },
         },
     },

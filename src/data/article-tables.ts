@@ -1151,4 +1151,33 @@ export const articleTables: Record<string, Record<Lang, ArticleTable>> = {
       ],
     },
   },
+
+  // The three designs considered for ad-hoc chat charts in AI Budget (ABA-882), from the design
+  // spec's "Options considered" table. B was built.
+  'adhoc-charts-options': {
+    ru: {
+      headers: ['Вариант', 'Что делает модель', 'Решение'],
+      rows: [
+        ['A. Добавлять типы в фиксированный каталог', 'Выбирает тип и период', 'Не умеет фильтр по предмету, список бесконечен. Оставлен для особых макетов вроде календаря трат'],
+        ['B. Спецификация, которую вычисляет сервер', 'Заполняет перечисления и передаёт слово пользователя как есть', 'Выбран: цифры невозможно выдумать, переиспользуется готовый конвейер графиков'],
+        ['C. Модель пишет Vega-Lite, сервер подставляет данные', 'Описывает и график, и агрегацию', 'Отвергнут: правила сплитов, возвратов и валют теряются или дублируются, результат не протестировать'],
+      ],
+    },
+    en: {
+      headers: ['Option', 'What the model does', 'Verdict'],
+      rows: [
+        ['A. Keep adding types to the fixed catalogue', 'Picks a type and a period', 'Cannot filter by subject, and the list never ends. Kept for special layouts such as the spending calendar'],
+        ['B. A spec the server evaluates', 'Fills enums and passes the user\'s word as typed', 'Chosen: numbers cannot be made up, and the existing chart pipeline is reused'],
+        ['C. The model writes Vega-Lite, the server injects data', 'Describes both the chart and the aggregation', 'Rejected: split, refund and currency rules are lost or duplicated, and the output cannot be tested'],
+      ],
+    },
+    pl: {
+      headers: ['Wariant', 'Co robi model', 'Decyzja'],
+      rows: [
+        ['A. Dokładać typy do stałego katalogu', 'Wybiera typ i okres', 'Nie potrafi filtrować po temacie, a lista nie ma końca. Zostaje dla specjalnych układów, jak kalendarz wydatków'],
+        ['B. Specyfikacja liczona przez serwer', 'Wypełnia wyliczenia i przekazuje słowo użytkownika bez zmian', 'Wybrany: liczb nie da się zmyślić, a gotowy potok wykresów działa dalej'],
+        ['C. Model pisze Vega-Lite, serwer wstawia dane', 'Opisuje i wykres, i agregację', 'Odrzucony: reguły podziałów, zwrotów i walut giną albo się dublują, a wyniku nie da się przetestować'],
+      ],
+    },
+  },
 };

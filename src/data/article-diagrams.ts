@@ -2794,4 +2794,51 @@ export const articleDiagrams: Record<string, Record<Lang, string>> = {
   TR --> PUSH["Powiadomienie push"]
   PUSH -->|nieprzeczytane| MAIL["E-mail"]`,
   },
+  'adhoc-charts-flow': {
+    ru: `flowchart TB
+  Q["Вопрос в чате или боте"] --> M["Модель: спецификация<br/>мера, предмет, группировка,<br/>форма, период"]
+  M --> G["Тариф и шифрование"]
+  G --> R["Поиск предмета по имени<br/>проект → категория → тег → мерчант"]
+  R -->|не найдено| S["Смысловое сопоставление<br/>с категориями"]
+  S -->|не найдено| T["Поиск по описаниям<br/>и строкам чеков"]
+  R --> C{"Кэш 10 минут"}
+  S --> C
+  T --> C
+  C -->|промах| A["Загрузка и агрегация<br/>по правилам аналитики"]
+  A --> SER["Ряд данных"]
+  C -->|попадание| SER
+  SER --> APP["Приложение:<br/>нативная карточка"]
+  SER --> BOT["Боты: SVG → PNG<br/>через resvg"]
+  APP -->|«Поделиться» — та же спецификация| G`,
+    en: `flowchart TB
+  Q["Question in the chat or a bot"] --> M["Model: the spec<br/>measure, subject, grouping,<br/>form, period"]
+  M --> G["Tier and encryption"]
+  G --> R["Subject by name<br/>project → category → tag → merchant"]
+  R -->|no match| S["Semantic match<br/>against categories"]
+  S -->|no match| T["Search descriptions<br/>and receipt lines"]
+  R --> C{"10-minute cache"}
+  S --> C
+  T --> C
+  C -->|miss| A["Load and aggregate<br/>with the analytics rules"]
+  A --> SER["Data series"]
+  C -->|hit| SER
+  SER --> APP["App:<br/>native card"]
+  SER --> BOT["Bots: SVG → PNG<br/>via resvg"]
+  APP -->|Share sends the same spec| G`,
+    pl: `flowchart TB
+  Q["Pytanie w czacie lub bocie"] --> M["Model: specyfikacja<br/>miara, temat, grupowanie,<br/>forma, okres"]
+  M --> G["Plan i szyfrowanie"]
+  G --> R["Temat po nazwie<br/>projekt → kategoria → tag → sklep"]
+  R -->|brak| S["Dopasowanie znaczeniowe<br/>do kategorii"]
+  S -->|brak| T["Wyszukiwanie w opisach<br/>i pozycjach paragonów"]
+  R --> C{"Pamięć podręczna 10 min"}
+  S --> C
+  T --> C
+  C -->|brak w pamięci| A["Odczyt i agregacja<br/>według reguł analityki"]
+  A --> SER["Seria danych"]
+  C -->|trafienie| SER
+  SER --> APP["Aplikacja:<br/>natywna karta"]
+  SER --> BOT["Boty: SVG → PNG<br/>przez resvg"]
+  APP -->|„Udostępnij” — ta sama specyfikacja| G`,
+  },
 };

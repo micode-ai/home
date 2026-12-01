@@ -55,6 +55,7 @@ Contact: development@mi-code.pl — Jana Heweliusza 11 lok. 811, 80-890 Gdańsk,
 - [AI Budget public API and OAuth: what our reviews found](https://mi-code.pl/blog/ai-budget-public-api-oauth-ai-accounting/): How the AI Budget public API was built (own OAuth server, mandatory PKCE, hashed opaque tokens, a changes feed with a 10-second lag, multi-account grants), how eKsięgowy AI keeps company spending apart from private and reconciles it with wFirma, and the eight review findings fixed before launch.
 - [AI Budget MCP connector for Claude and ChatGPT: how we built it](https://mi-code.pl/blog/ai-budget-mcp-connector-claude-chatgpt/): How AI Budget built a read-only MCP connector for Claude and ChatGPT on its existing OAuth platform, and what security reviews found.
 - [Support chat in 11 languages for one developer: how we built it](https://mi-code.pl/blog/ai-budget-support-chat-eleven-languages/): How AI Budget's in-app support chat lets one developer answer users in eleven languages: translation stored once on write, Telegram replies routed only by the card, a once-only unread-reply e-mail, and a Chrome Translate crash in React.
+- [LLM chat charts where the model never sees an amount](https://mi-code.pl/blog/ai-budget-chat-charts-model-never-sees-amounts/): How AI Budget draws ad-hoc charts from a chat question while the LLM never sees an amount: a narrow spec, subject resolution, and aggregation rules.
 
 ## FAQ
 
