@@ -55,6 +55,11 @@
         ],
         "links": [
             {
+                "type": "playStore",
+                "url": "https://play.google.com/store/apps/details?id=pl.eksiegowyai.twa",
+                "labelKey": "products.links.playStore"
+            },
+            {
                 "type": "github",
                 "url": "https://github.com/micode-ai/accounting-ai-agent",
                 "labelKey": "products.links.github"
@@ -67,7 +72,8 @@
             { "questionKey": "products.accountingAI.faq.q2.question", "answerKey": "products.accountingAI.faq.q2.answer" },
             { "questionKey": "products.accountingAI.faq.q3.question", "answerKey": "products.accountingAI.faq.q3.answer" },
             { "questionKey": "products.accountingAI.faq.q4.question", "answerKey": "products.accountingAI.faq.q4.answer" },
-            { "questionKey": "products.accountingAI.faq.q5.question", "answerKey": "products.accountingAI.faq.q5.answer" }
+            { "questionKey": "products.accountingAI.faq.q5.question", "answerKey": "products.accountingAI.faq.q5.answer" },
+            { "questionKey": "products.accountingAI.faq.q6.question", "answerKey": "products.accountingAI.faq.q6.answer" }
         ]
     },
     {

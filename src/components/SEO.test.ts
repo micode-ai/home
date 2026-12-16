@@ -8,6 +8,7 @@ import enTranslations from '../data/en.json';
 import ruTranslations from '../data/ru.json';
 // `?raw` rather than fs: the tsconfig for src/ has no node types.
 import indexHtml from '../../index.html?raw';
+import accountingAiHtml from '../../products/accounting-ai/index.html?raw';
 
 // "micode" is the brand query the site loses on today, and the entity's only
 // declared name was the legal one ("MiCode Sp. z o.o."). The bare brand and the
@@ -67,5 +68,24 @@ describe('static JSON-LD in index.html stays in sync', () => {
 
   it('declares legalName in the static graph', () => {
     expect(indexHtml).toContain('"legalName": "MiCode Sp. z o.o."');
+  });
+});
+
+describe('eKsięgowy AI Android app in structured data', () => {
+  const PLAY_URL = 'https://play.google.com/store/apps/details?id=pl.eksiegowyai.twa';
+
+  it('declares the Android app and its Play listing on the home page', () => {
+    const app = renderedGraph().find(
+      (entry) => entry['@type'] === 'SoftwareApplication' && entry.name === 'Accounting AI Agent'
+    );
+    expect(app).toBeTruthy();
+    expect(app!.operatingSystem).toBe('Web, Android');
+    expect(app!.downloadUrl).toBe(PLAY_URL);
+  });
+
+  it('declares the Play install URL in the product page head', () => {
+    expect(accountingAiHtml).toContain('"operatingSystem": "Web, Android"');
+    expect(accountingAiHtml).toContain(`"installUrl": "${PLAY_URL}"`);
+    expect(accountingAiHtml).toContain(`"downloadUrl": "${PLAY_URL}"`);
   });
 });
