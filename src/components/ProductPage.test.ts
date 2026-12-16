@@ -31,6 +31,30 @@ describe('ProductPage i18n', () => {
   });
 });
 
+const EKSIEGOWY_PLAY_URL = 'https://play.google.com/store/apps/details?id=pl.eksiegowyai.twa';
+
+describe('ProductPage Google Play link', () => {
+  it.each([
+    ['pl', 'Google Play'],
+    ['en', 'Get it on Google Play'],
+    ['ru', 'Google Play'],
+  ] as const)('shows the eKsięgowy AI Play Store link in the hero (%s)', (lang, label) => {
+    languageStore.set(lang);
+    const { container } = render(ProductPage, { props: { productId: 'accounting-ai' } });
+    const link = container.querySelector<HTMLAnchorElement>(`.hero-link[href="${EKSIEGOWY_PLAY_URL}"]`);
+    expect(link).toBeTruthy();
+    expect(link!.textContent).toContain(label);
+    expect(link!.getAttribute('target')).toBe('_blank');
+    expect(link!.getAttribute('rel')).toContain('noopener');
+  });
+
+  it('answers the mobile app question in the FAQ', () => {
+    languageStore.set('en');
+    const { getByText } = render(ProductPage, { props: { productId: 'accounting-ai' } });
+    expect(getByText('Is there a mobile app?')).toBeTruthy();
+  });
+});
+
 describe('ProductPage related article link', () => {
   it('links to the related blog article for legalka-kb (en)', async () => {
     languageStore.set('en');
@@ -70,7 +94,7 @@ describe('ProductPage outbound link tracking', () => {
 
   it('fires an outbound click carrying the link type for a github link', async () => {
     const { container } = render(ProductPage, { props: { productId: 'accounting-ai' } });
-    await fireEvent.click(container.querySelector('.hero-link')!);
+    await fireEvent.click(container.querySelector('.hero-link[href*="github.com"]')!);
     expect(window.gtag).toHaveBeenCalledWith(
       'event',
       'click',
@@ -78,9 +102,19 @@ describe('ProductPage outbound link tracking', () => {
     );
   });
 
+  it('fires an outbound click carrying the link type for the Google Play link', async () => {
+    const { container } = render(ProductPage, { props: { productId: 'accounting-ai' } });
+    await fireEvent.click(container.querySelector('.hero-link[href*="play.google.com"]')!);
+    expect(window.gtag).toHaveBeenCalledWith(
+      'event',
+      'click',
+      expect.objectContaining({ outbound: true, link_type: 'playStore', item_id: 'accounting-ai' })
+    );
+  });
+
   it('fires an outbound click from the links section further down the page', async () => {
     const { container } = render(ProductPage, { props: { productId: 'accounting-ai' } });
-    await fireEvent.click(container.querySelector('.content-link')!);
+    await fireEvent.click(container.querySelector('.content-link[href*="github.com"]')!);
     expect(window.gtag).toHaveBeenCalledWith(
       'event',
       'click',
@@ -140,6 +174,11 @@ describe('ProductPage structured data', () => {
     );
   });
 
+  it('lists the eKsięgowy AI Google Play listing as sameAs', () => {
+    const container = renderProduct('accounting-ai', 'pl');
+    expect(ofType(container, 'SoftwareApplication')?.sameAs).toContain(EKSIEGOWY_PLAY_URL);
+  });
+
   it('names MiCode as the publisher', () => {
     const container = renderProduct('accounting-ai', 'pl');
     expect(ofType(container, 'SoftwareApplication')?.publisher?.name).toBe('MiCode Sp. z o.o.');
@@ -147,7 +186,7 @@ describe('ProductPage structured data', () => {
 
   it('publishes the product FAQ as a FAQPage', () => {
     const container = renderProduct('accounting-ai', 'pl');
-    expect(ofType(container, 'FAQPage')?.mainEntity).toHaveLength(5);
+    expect(ofType(container, 'FAQPage')?.mainEntity).toHaveLength(6);
   });
 
   it('localizes the FAQ answers', () => {

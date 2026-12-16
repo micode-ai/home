@@ -157,7 +157,7 @@
   const productSchemaMeta: Record<string, { applicationCategory: string; operatingSystem: string }> = {
     'budget-assistant': { applicationCategory: 'FinanceApplication', operatingSystem: 'Android' },
     'ngx-chat': { applicationCategory: 'DeveloperApplication', operatingSystem: 'Cross-platform' },
-    'accounting-ai': { applicationCategory: 'BusinessApplication', operatingSystem: 'Web' },
+    'accounting-ai': { applicationCategory: 'BusinessApplication', operatingSystem: 'Web, Android' },
     'emarketing-ai': { applicationCategory: 'BusinessApplication', operatingSystem: 'Web' },
     'testing-ai': { applicationCategory: 'BusinessApplication', operatingSystem: 'Web' }
   };

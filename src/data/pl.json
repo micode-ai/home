@@ -188,8 +188,9 @@
         "q1": { "question": "Czym jest Accounting AI Agent?", "answer": "Asystent AI dla księgowych i właścicieli firm w Polsce, łączący sztuczną inteligencję z głęboką wiedzą o polskim prawie podatkowym i integrujący się z platformą wFirma." },
         "q2": { "question": "Czy integruje się z wFirma?", "answer": "Tak — integruje się bezpośrednio z wFirma, zapewniając automatyczną synchronizację danych i dostęp w czasie rzeczywistym do dokumentów finansowych, bez ręcznego wprowadzania danych." },
         "q3": { "question": "Jakie obszary podatkowe obejmuje?", "answer": "Doradza w zakresie VAT, PIT i CIT oraz pomaga poruszać się po wymaganiach ZUS, zgodnie z polskimi standardami księgowymi." },
-        "q4": { "question": "Ile to kosztuje?", "answer": "Jest darmowy na GitHub, a plany subskrypcji dostępne są na stronie eKsiegowyAi.pl." },
-        "q5": { "question": "Czy Accounting AI Agent to sztuczna inteligencja, czy człowiek?", "answer": "Gdy zadajesz pytania Accounting AI Agent, rozmawiasz z systemem sztucznej inteligencji, a nie z księgowym. Ujawniamy to zgodnie z art. 50 unijnego AI Act, którego obowiązki przejrzystości obowiązują od 2 sierpnia 2026 roku. Więcej o tym wymogu piszemy w artykule „AI Act w sierpniu 2026: co przesunięto, a co obowiązuje od dziś”." }
+        "q4": { "question": "Ile to kosztuje?", "answer": "Kod źródłowy jest bezpłatnie dostępny na GitHub. Aplikacja na system Android w Google Play jest bezpłatna, a plany subskrypcji, w tym plan Pro, są dostępne na stronie eKsiegowyAi.pl oraz w aplikacji." },
+        "q5": { "question": "Czy Accounting AI Agent to sztuczna inteligencja, czy człowiek?", "answer": "Gdy zadajesz pytania Accounting AI Agent, rozmawiasz z systemem sztucznej inteligencji, a nie z księgowym. Ujawniamy to zgodnie z art. 50 unijnego AI Act, którego obowiązki przejrzystości obowiązują od 2 sierpnia 2026 roku. Więcej o tym wymogu piszemy w artykule „AI Act w sierpniu 2026: co przesunięto, a co obowiązuje od dziś”." },
+        "q6": { "question": "Czy jest dostępna aplikacja mobilna?", "answer": "Tak. Aplikacja eKsięgowy AI na system Android jest dostępna w sklepie Google Play. Pobranie aplikacji jest bezpłatne, a plan Pro można wykupić w aplikacji. Z usługi można także korzystać w przeglądarce na stronie eKsiegowyAi.pl." }
       }
     },
     "emarketingAI": {
