@@ -2841,4 +2841,36 @@ export const articleDiagrams: Record<string, Record<Lang, string>> = {
   SER --> BOT["Boty: SVG → PNG<br/>przez resvg"]
   APP -->|„Udostępnij” — ta sama specyfikacja| G`,
   },
+  'eksiegowy-play-alt-billing': {
+    ru: `flowchart TB
+  W["Сайт в TWA:<br/>«Подписаться»"] -->|"запрос nonce"| N1["API: одноразовый nonce<br/>Redis, 10 мин"]
+  N1 --> A["Нативная активность<br/>(intent-ссылка с nonce)"]
+  A --> G["Play Billing:<br/>доступность, окно Google,<br/>токен внешней транзакции"]
+  G -->|"nonce + токен"| C["API: nonce гасится,<br/>токен сохраняется,<br/>сессия Stripe Checkout"]
+  C --> S["Stripe Checkout<br/>в Custom Tab"]
+  S -->|"возврат на наш домен"| W
+  S --> H["Вебхуки Stripe:<br/>платёж, продление, возврат"]
+  H --> R["Отчёт в Google<br/>в течение 24 ч"]
+  J["Задача раз в 10 мин:<br/>повторы, алерт через 12 ч"] -.-> R`,
+    en: `flowchart TB
+  W["Web app in the TWA:<br/>Subscribe"] -->|"ask for a nonce"| N1["API: one-time nonce<br/>Redis, 10 min"]
+  N1 --> A["Native activity<br/>(intent link with the nonce)"]
+  A --> G["Play Billing:<br/>availability, Google's dialog,<br/>external transaction token"]
+  G -->|"nonce + token"| C["API: nonce used once,<br/>token stored,<br/>Stripe Checkout session"]
+  C --> S["Stripe Checkout<br/>in a Custom Tab"]
+  S -->|"return to our origin"| W
+  S --> H["Stripe webhooks:<br/>payment, renewal, refund"]
+  H --> R["Report to Google<br/>within 24 h"]
+  J["Job every 10 min:<br/>retries, alert after 12 h"] -.-> R`,
+    pl: `flowchart TB
+  W["Strona w TWA:<br/>„Subskrybuj”"] -->|"prośba o nonce"| N1["API: jednorazowy nonce<br/>Redis, 10 min"]
+  N1 --> A["Aktywność natywna<br/>(link intent z nonce)"]
+  A --> G["Play Billing:<br/>dostępność, okno Google,<br/>token transakcji zewnętrznej"]
+  G -->|"nonce + token"| C["API: nonce zużyty,<br/>token zapisany,<br/>sesja Stripe Checkout"]
+  C --> S["Stripe Checkout<br/>w Custom Tab"]
+  S -->|"powrót do naszej domeny"| W
+  S --> H["Webhooki Stripe:<br/>płatność, odnowienie, zwrot"]
+  H --> R["Zgłoszenie do Google<br/>w ciągu 24 h"]
+  J["Zadanie co 10 min:<br/>ponowienia, alert po 12 h"] -.-> R`,
+  },
 };

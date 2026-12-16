@@ -1180,4 +1180,39 @@ export const articleTables: Record<string, Record<Lang, ArticleTable>> = {
       ],
     },
   },
+  'eksiegowy-play-requirements': {
+    ru: {
+      headers: ["Требование Google Play","Что мы сделали"],
+      rows: [
+        ["Приложение подтверждено, без адресной строки","Digital Asset Links: /.well-known/assetlinks.json генерируется на лету из переменной окружения"],
+        ["Подпись","Ключ приложения хранит Google Play App Signing; наш ключ загрузки — вне репозитория"],
+        ["Никаких внешних цен и оплаты в приложении","usePlayApp() прячет все цены и кнопки Pro; флаг лежит в sessionStorage"],
+        ["Удаление аккаунта в приложении и на сайте","DELETE /api/users/me, кнопка в профиле и публичная страница /delete-account; сначала отмена в Stripe"],
+        ["Продажа мимо Play Billing (только ЕЭЗ)","Альтернативная оплата: нативный процесс Play Billing Library, окно Google, токен внешней транзакции"],
+        ["Отчёт о каждой транзакции за 24 ч","Play Developer API externaltransactions, повторы раз в 10 мин, алерт через 12 ч"],
+      ],
+    },
+    en: {
+      headers: ["Google Play requirement","What we built"],
+      rows: [
+        ["App verified, no address bar","Digital Asset Links: /.well-known/assetlinks.json generated at runtime from an environment variable"],
+        ["Signing","Google Play App Signing holds the app key; our upload key stays outside the repository"],
+        ["No outside prices or checkout in the app","usePlayApp() hides every price and upgrade CTA; the flag lives in sessionStorage"],
+        ["Account deletion in the app and on the web","DELETE /api/users/me, a profile button and a public /delete-account page; Stripe is cancelled first"],
+        ["Selling outside Play Billing (EEA only)","Alternative billing only: native Play Billing Library flow, Google’s dialog, external transaction token"],
+        ["Report every transaction within 24 h","Play Developer API externaltransactions, retry job every 10 min, alert after 12 h"],
+      ],
+    },
+    pl: {
+      headers: ["Wymóg Google Play","Co zbudowaliśmy"],
+      rows: [
+        ["Aplikacja zweryfikowana, bez paska adresu","Digital Asset Links: /.well-known/assetlinks.json generowany w locie ze zmiennej środowiskowej"],
+        ["Podpisywanie","Klucz aplikacji trzyma Google Play App Signing; nasz klucz przesyłania jest poza repozytorium"],
+        ["Żadnych zewnętrznych cen ani kasy w aplikacji","usePlayApp() ukrywa każdą cenę i przycisk Pro; flaga siedzi w sessionStorage"],
+        ["Usuwanie konta w aplikacji i na stronie","DELETE /api/users/me, przycisk w profilu i publiczna strona /delete-account; najpierw anulowanie w Stripe"],
+        ["Sprzedaż poza Play Billing (tylko EOG)","Program płatności alternatywnych: natywny proces Play Billing Library, okno Google, token transakcji zewnętrznej"],
+        ["Zgłoszenie każdej transakcji w 24 h","Play Developer API externaltransactions, ponowienia co 10 min, alert po 12 h"],
+      ],
+    },
+  },
 };

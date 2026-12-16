@@ -83,6 +83,7 @@ export default defineConfig({
                 aiBudgetMcpConnectorClaudeChatgptArticle: resolve(__dirname, "blog/ai-budget-mcp-connector-claude-chatgpt/index.html"),
                 aiBudgetSupportChatElevenLanguagesArticle: resolve(__dirname, "blog/ai-budget-support-chat-eleven-languages/index.html"),
                 aiBudgetChatChartsModelNeverSeesAmountsArticle: resolve(__dirname, "blog/ai-budget-chat-charts-model-never-sees-amounts/index.html"),
+                eksiegowyAiGooglePlayTwaAlternativeBillingArticle: resolve(__dirname, "blog/eksiegowy-ai-google-play-twa-alternative-billing/index.html"),
             },
         },
     },
