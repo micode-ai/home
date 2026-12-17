@@ -84,6 +84,7 @@ export default defineConfig({
                 aiBudgetSupportChatElevenLanguagesArticle: resolve(__dirname, "blog/ai-budget-support-chat-eleven-languages/index.html"),
                 aiBudgetChatChartsModelNeverSeesAmountsArticle: resolve(__dirname, "blog/ai-budget-chat-charts-model-never-sees-amounts/index.html"),
                 eksiegowyAiGooglePlayTwaAlternativeBillingArticle: resolve(__dirname, "blog/eksiegowy-ai-google-play-twa-alternative-billing/index.html"),
+                unhobblingClaudeCodeHarnessTwoProjectsArticle: resolve(__dirname, "blog/unhobbling-claude-code-harness-two-projects/index.html"),
             },
         },
     },

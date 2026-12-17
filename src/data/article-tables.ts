@@ -1215,4 +1215,71 @@ export const articleTables: Record<string, Record<Lang, ArticleTable>> = {
       ],
     },
   },
+  "harness-antipatterns": {
+    ru: {
+      headers: ["Анти-паттерн", "Цена в бенчмарке статьи", "AI Budget / eKsięgowy AI"],
+      rows: [
+        ["IMPORTANT / MUST / CRITICAL как усилители", "около +11%", "Редко, почти всегда с причиной / нет. Оставили"],
+        ["Ритуалы «перепроверь ещё раз»", "около +23%", "В файлах проектов нет; пользовательский плагин вставлял обязательную проверку скиллов в обоих. Плагин выключен"],
+        ["Ревьюер после каждого шага", "около +89%", "Плагин: два ревьюера на задачу / команда code review из пяти агентов. Заменено одной проверкой в конце"],
+        ["Фиксированные роли, обязательное делегирование", "около +55%", "11 агентов-ролей и конвейер из шести / четыре команды по 5–7 агентов. Выведены, знания в wiki"],
+        ["Устаревшие правила процесса", "Claude Code убрал 80%+ промпта", "122 указателя на фичи в CLAUDE.md / три правила про несуществующий код. Удалены"],
+      ],
+    },
+    en: {
+      headers: ["Anti-pattern", "Cost in the article's benchmark", "AI Budżet / eKsięgowy AI"],
+      rows: [
+        ["IMPORTANT / MUST / CRITICAL as boosters", "about +11%", "Rare, almost all with a reason / none. Left as is"],
+        ["\"Double-check your work\" rituals", "about +23%", "None in project files; a user-level plugin injected mandatory skill checks in both. Plugin off"],
+        ["A reviewer after every step", "about +89%", "The plugin ran two reviewers per task / a five-agent code review team. Replaced by one check at the end"],
+        ["Fixed specialist roles, mandated delegation", "about +55%", "11 role agents and a six-agent pipeline / four teams of 5–7 agents. Retired, knowledge moved to the wiki"],
+        ["Outdated process rules", "Claude Code cut 80%+ of its prompt", "122 feature pointers in CLAUDE.md / three rules pointing at code that does not exist. Removed"],
+      ],
+    },
+    pl: {
+      headers: ["Antywzorzec", "Koszt w benchmarku artykułu", "AI Budżet / eKsięgowy AI"],
+      rows: [
+        ["IMPORTANT / MUST / CRITICAL jako wzmacniacze", "około +11%", "Rzadko, prawie zawsze z powodem / brak. Bez zmian"],
+        ["Rytuały „sprawdź jeszcze raz”", "około +23%", "Brak w plikach projektów; plugin użytkownika wstrzykiwał obowiązkowe sprawdzanie skilli w obu. Plugin wyłączony"],
+        ["Recenzent po każdym kroku", "około +89%", "Plugin: dwóch recenzentów na zadanie / pięcioosobowy zespół code review. Zastąpione jedną kontrolą na końcu"],
+        ["Stałe role specjalistów, narzucone delegowanie", "około +55%", "11 agentów-ról i potok sześciu agentów / cztery zespoły po 5–7 agentów. Wycofane, wiedza w wiki"],
+        ["Przestarzałe reguły procesu", "Claude Code wyciął ponad 80% promptu", "122 wskaźniki funkcji w CLAUDE.md / trzy reguły wskazujące nieistniejący kod. Usunięte"],
+      ],
+    },
+  },
+  "harness-before-after": {
+    ru: {
+      headers: ["", "AI Budget до", "AI Budget после", "eKsięgowy AI до", "eKsięgowy AI после"],
+      rows: [
+        ["CLAUDE.md, загружается в каждой сессии (слов)", "12 319", "4 284", "2 469", "1 801"],
+        ["Указатели на фичи, дублирующие wiki", "122", "0", "0", "0"],
+        ["Предписанный мультиагентный процесс", "конвейер из 6 агентов на фичу", "когда делегировать", "4 команды по 5–7 агентов", "когда делегировать"],
+        ["Субагенты", "15", "4", "10", "3"],
+        ["Правила агентов, противоречащие коду", "2 найдено", "0", "3 найдено", "0"],
+        ["Стартовый хук с EXTREMELY_IMPORTANT", "включён", "выключен", "включён", "выключен"],
+      ],
+    },
+    en: {
+      headers: ["", "AI Budżet before", "AI Budżet after", "eKsięgowy AI before", "eKsięgowy AI after"],
+      rows: [
+        ["CLAUDE.md, loaded every session (words)", "12,319", "4,284", "2,469", "1,801"],
+        ["Feature pointers duplicating the wiki", "122", "0", "0", "0"],
+        ["Prescribed multi-agent process", "6-agent pipeline per feature", "when to delegate", "4 teams of 5–7 agents", "when to delegate"],
+        ["Sub-agents", "15", "4", "10", "3"],
+        ["Agent rules contradicting the code", "2 found", "0", "3 found", "0"],
+        ["Session-start hook with EXTREMELY_IMPORTANT", "on", "off", "on", "off"],
+      ],
+    },
+    pl: {
+      headers: ["", "AI Budżet przed", "AI Budżet po", "eKsięgowy AI przed", "eKsięgowy AI po"],
+      rows: [
+        ["CLAUDE.md, wczytywany w każdej sesji (słowa)", "12 319", "4 284", "2 469", "1 801"],
+        ["Wskaźniki funkcji dublujące wiki", "122", "0", "0", "0"],
+        ["Narzucony proces wieloagentowy", "potok 6 agentów na funkcję", "kiedy delegować", "4 zespoły po 5–7 agentów", "kiedy delegować"],
+        ["Subagenci", "15", "4", "10", "3"],
+        ["Reguły agentów sprzeczne z kodem", "2 znalezione", "0", "3 znalezione", "0"],
+        ["Hook startowy z EXTREMELY_IMPORTANT", "włączony", "wyłączony", "włączony", "wyłączony"],
+      ],
+    },
+  },
 };
