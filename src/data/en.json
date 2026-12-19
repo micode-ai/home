@@ -340,7 +340,8 @@
         "about": "About us",
         "socialMedia": "Follow us",
         "glossary": "Glossary",
-        "press": "Press kit"
+        "press": "Press kit",
+        "resources": "AI templates"
     },
     "glossary": {
         "title": "AI & tax glossary",
@@ -541,6 +542,35 @@
         "button": "Discuss your project",
         "articleMessage": "Hi! After reading \"{title}\" I would like to discuss a similar project: ",
         "productMessage": "Hi! I am interested in {name} and would like to discuss implementation: "
+    },
+    "resources": {
+        "title": "Free AI templates and checklists",
+        "metaDesc": "Free downloadable templates: AI project brief, vendor evaluation checklist and data-readiness checklist. No sign-up.",
+        "intro": "Practical files to help you prepare internally before we talk. No sign-up and no e-mail address required.",
+        "download": "Download",
+        "formatLabel": "Format",
+        "languageLabel": "Language",
+        "noEmail": "The files are free and need no contact details.",
+        "ctaTitle": "Already have a brief?",
+        "ctaText": "Tell us what you need and we will come back with a concrete proposal.",
+        "ctaButton": "Discuss your project",
+        "formats": {
+            "md": "Markdown (.md), opens in any editor"
+        },
+        "items": {
+            "ai-project-brief": {
+                "title": "AI project brief",
+                "description": "Seven sections: goal, process, data, integrations, rules, timeline and budget, risks. Ready to send to a vendor."
+            },
+            "vendor-evaluation-checklist": {
+                "title": "AI vendor evaluation checklist",
+                "description": "Questions on scope, data, quality, code ownership and cost — with a score to compare offers."
+            },
+            "data-readiness-checklist": {
+                "title": "Data-readiness checklist",
+                "description": "Five areas: inventory, access, quality, GDPR and operations — so you know whether to start a pilot."
+            }
+        }
     },
     "press": {
         "title": "Press kit",

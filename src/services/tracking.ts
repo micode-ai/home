@@ -29,6 +29,7 @@ export function pageType(pathname: string): string {
   if (first === 'blog') return second ? 'article' : 'blog_listing';
   if (first === 'products') return 'product';
   if (first === 'privacy-policy') return 'privacy';
+  if (first === 'resources') return 'resources';
   return 'other';
 }
 

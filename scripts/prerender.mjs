@@ -250,6 +250,7 @@ async function run() {
   const { renderPage: renderArticle } = await import('../dist-ssr/article.js');
   const { renderPage: renderPrivacyPolicy } = await import('../dist-ssr/privacyPolicy.js');
   const { renderPage: renderPress } = await import('../dist-ssr/press.js');
+  const { renderPage: renderResources } = await import('../dist-ssr/resources.js');
   const { renderPage: renderDreamingLog } = await import('../dist-ssr/dreamingLog.js');
   const { renderPage: renderIndustry } = await import('../dist-ssr/industry.js');
   const { renderPage: renderGlossary } = await import('../dist-ssr/glossary.js');
@@ -378,6 +379,17 @@ async function run() {
       jsonLdFor: (l) => (l === 'pl' ? undefined : webPageJsonLd(t('press.title', l))),
       metaFor: (l) =>
         l === 'pl' ? null : { title: `${t('press.title', l)} — MiCode`, description: t('press.metaDesc', l) },
+    },
+    {
+      distRoute: 'resources/index.html',
+      urlPath: 'resources/',
+      priority: '0.6',
+      changefreq: 'monthly',
+      lastmod: gitDate(['resources', 'src/components/ResourcesPage.svelte', 'src/data/resources.json', 'public/downloads/resources']),
+      render: (l) => renderResources(l),
+      jsonLdFor: (l) => (l === 'pl' ? undefined : webPageJsonLd(t('resources.title', l))),
+      metaFor: (l) =>
+        l === 'pl' ? null : { title: `${t('resources.title', l)} — MiCode`, description: t('resources.metaDesc', l) },
     },
     {
       distRoute: 'ai-dreaming/index.html',

@@ -326,7 +326,8 @@
     "about": "O firmie",
     "socialMedia": "Obserwuj nas",
     "glossary": "Słownik pojęć",
-    "press": "Materiały prasowe"
+    "press": "Materiały prasowe",
+    "resources": "Szablony AI"
   },
   "glossary": {
     "title": "Słownik pojęć AI i podatkowych",
@@ -528,6 +529,35 @@
     "articleMessage": "Dzień dobry! Po lekturze artykułu „{title}” chcę omówić podobny projekt: ",
     "productMessage": "Dzień dobry! Interesuje mnie {name} — chcę omówić wdrożenie: "
   },
+    "resources": {
+        "title": "Darmowe szablony i checklisty AI",
+        "metaDesc": "Darmowe szablony do pobrania: brief projektu AI, checklista wyboru dostawcy i checklista gotowości danych. Bez rejestracji.",
+        "intro": "Praktyczne materiały, dzięki którym przygotujesz się wewnątrz firmy, zanim porozmawiamy. Bez rejestracji i bez podawania e-maila.",
+        "download": "Pobierz",
+        "formatLabel": "Format",
+        "languageLabel": "Język",
+        "noEmail": "Pliki są bezpłatne i nie wymagają podania danych kontaktowych.",
+        "ctaTitle": "Masz już brief?",
+        "ctaText": "Opisz, czego potrzebujesz — wrócimy z konkretną propozycją.",
+        "ctaButton": "Omów swój projekt",
+        "formats": {
+            "md": "Markdown (.md), otwiera się w każdym edytorze"
+        },
+        "items": {
+            "ai-project-brief": {
+                "title": "Brief projektu AI",
+                "description": "Siedem sekcji: cel, proces, dane, integracje, zasady, termin i budżet, ryzyka. Gotowy do wysłania dostawcy."
+            },
+            "vendor-evaluation-checklist": {
+                "title": "Checklista wyboru dostawcy AI",
+                "description": "Pytania o zakres, dane, jakość, własność kodu i koszty — z oceną punktową do porównania ofert."
+            },
+            "data-readiness-checklist": {
+                "title": "Checklista gotowości danych",
+                "description": "Pięć obszarów: inwentaryzacja, dostęp, jakość, RODO i eksploatacja — wiesz, czy zaczynać pilotaż."
+            }
+        }
+    },
     "press": {
         "title": "Materiały prasowe",
         "metaDesc": "Press kit MiCode: logotypy (SVG, PNG), kolory marki, opisy firmy w 50 i 150 słowach, zrzuty ekranu produktów i kontakt dla mediów.",

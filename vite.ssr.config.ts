@@ -18,6 +18,7 @@ export default defineConfig({
                 article: resolve(__dirname, "prerender/entries/article.ts"),
                 privacyPolicy: resolve(__dirname, "prerender/entries/privacy-policy.ts"),
                 press: resolve(__dirname, "prerender/entries/press.ts"),
+                resources: resolve(__dirname, "prerender/entries/resources.ts"),
                 dreamingLog: resolve(__dirname, "prerender/entries/dreamingLog.ts"),
                 industry: resolve(__dirname, "prerender/entries/industry.ts"),
                 glossary: resolve(__dirname, "prerender/entries/glossary.ts"),
