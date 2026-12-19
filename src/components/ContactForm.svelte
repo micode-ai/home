@@ -6,6 +6,8 @@
   import { t } from '../services/i18n';
   import { validateForm, type FormData } from '../services/validation';
   import { track, trackConversion } from '../services/tracking';
+  import { REPLY_LANGUAGES, REPLY_LANGUAGE_NAMES, replyLanguageParams } from '../services/replyLanguage';
+  import type { Language } from '../stores/languageStore';
 
   // Shown as the fallback next to the form, and reported under the same
   // `generate_lead` name so GA4 needs one key event for both routes to us.
@@ -20,6 +22,10 @@
     email: '',
     message: ''
   });
+
+  // null until the visitor picks one; the effective value then follows the site locale.
+  let chosenReplyLanguage = $state<Language | null>(null);
+  const replyLanguage = $derived<Language>(chosenReplyLanguage ?? $languageStore);
 
   let errors = $state<Partial<Record<keyof FormData, string>>>({});
   let gdprConsent = $state(false);
@@ -123,12 +129,14 @@
             from_name: formData.name,
             from_email: formData.email,
             message: formData.message,
+            ...replyLanguageParams(replyLanguage),
           },
           EMAILJS_PUBLIC_KEY
         );
 
         isSubmitted = true;
         formData = { name: '', email: '', message: '' };
+        chosenReplyLanguage = null;
         touched = {};
         trackConversion('generate_lead', { form: 'contact', method: 'form' });
       } catch (err) {
@@ -237,6 +245,24 @@
             <span class="error-message" id="message-error" role="alert">{errors.message}</span>
           {/if}
         </div>
+
+        <fieldset class="form-group reply-language">
+          <legend>{t('contact.replyLanguage', $languageStore)}</legend>
+          <div class="reply-language-options">
+            {#each REPLY_LANGUAGES as lang (lang)}
+              <label class="reply-language-option">
+                <input
+                  type="radio"
+                  name="reply-language"
+                  value={lang}
+                  checked={replyLanguage === lang}
+                  onchange={() => (chosenReplyLanguage = lang)}
+                />
+                <span>{REPLY_LANGUAGE_NAMES[lang]}</span>
+              </label>
+            {/each}
+          </div>
+        </fieldset>
 
         <div class="form-group gdpr-group">
           <label class="gdpr-label">
@@ -675,5 +701,34 @@
     .submit-button:hover {
       transform: none;
     }
+  }
+
+  .reply-language {
+    border: 0;
+    padding: 0;
+    margin-left: 0;
+    margin-right: 0;
+    min-width: 0;
+  }
+
+  .reply-language legend {
+    padding: 0;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--color-text-primary);
+  }
+
+  .reply-language-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+
+  .reply-language-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0;
+    cursor: pointer;
   }
 </style>

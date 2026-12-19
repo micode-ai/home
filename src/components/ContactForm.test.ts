@@ -257,3 +257,23 @@ describe('ContactForm brief prefill event', () => {
     });
   });
 });
+
+describe('ContactForm reply language', () => {
+  it('sends the chosen reply language and subject tag', async () => {
+    vi.mocked(emailjs.send).mockReset();
+    vi.mocked(emailjs.send).mockResolvedValue({ status: 200, text: 'OK' });
+    const { container } = render(ContactForm);
+    const radios = container.querySelectorAll('input[name="reply-language"]');
+    expect(radios.length).toBe(3);
+    await fireEvent.click(radios[2]);
+    await fireEvent.input(container.querySelector('#name')!, { target: { value: 'Ann' } });
+    await fireEvent.input(container.querySelector('#email')!, { target: { value: 'a@b.co' } });
+    await fireEvent.input(container.querySelector('#message')!, { target: { value: 'Hello' } });
+    await fireEvent.click(container.querySelector('#gdpr-consent')!);
+    await fireEvent.submit(container.querySelector('form')!);
+    await waitFor(() => expect(emailjs.send).toHaveBeenCalled());
+    const params = vi.mocked(emailjs.send).mock.calls[0][2] as Record<string, string>;
+    expect(params.reply_language).toBe('ru');
+    expect(params.subject_tag).toBe('[RU]');
+  });
+});

@@ -308,6 +308,7 @@
     "send": "Wyślij",
     "success": "Dziękujemy za wiadomość! Skontaktujemy się wkrótce.",
     "responsePromise": "Zazwyczaj odpowiadamy w ciągu 1 dnia roboczego.",
+    "replyLanguage": "W jakim języku chcesz otrzymać odpowiedź?",
     "alternativeContact": "Lub napisz do nas bezpośrednio:",
     "sending": "Wysyłanie...",
     "errors": {
