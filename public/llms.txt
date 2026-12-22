@@ -58,6 +58,7 @@ Contact: development@mi-code.pl — Jana Heweliusza 11 lok. 811, 80-890 Gdańsk,
 - [LLM chat charts where the model never sees an amount](https://mi-code.pl/blog/ai-budget-chat-charts-model-never-sees-amounts/): How AI Budget draws ad-hoc charts from a chat question while the LLM never sees an amount: a narrow spec, subject resolution, and aggregation rules.
 - [eKsięgowy AI on Google Play: TWA and EEA alternative billing](https://mi-code.pl/blog/eksiegowy-ai-google-play-twa-alternative-billing/): How MICODE shipped eKsięgowy AI to Google Play: a TWA, Play-compliant pricing and account deletion, Stripe under EEA alternative billing with 24-hour transaction reporting, and store graphics rendered in code.
 - [Trimming Claude Code harnesses in two projects: what actually cost tokens](https://mi-code.pl/blog/unhobbling-claude-code-harness-two-projects/): How MiCode audited the Claude Code harnesses of AI Budżet and eKsięgowy AI against Anthropic's unhobbling article: a regrown CLAUDE.md trimmed by two thirds, four fixed agent teams replaced, eighteen agents retired with their knowledge moved to the wiki.
+- [GPT-4o retirement: moving five products to GPT-6](https://mi-code.pl/blog/openai-model-retirement-gpt-6-migration/): How MiCode moved five products off retiring OpenAI models to GPT-6: shutdown dates, code changes, own test results and costs.
 
 ## FAQ
 

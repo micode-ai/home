@@ -1282,4 +1282,65 @@ export const articleTables: Record<string, Record<Lang, ArticleTable>> = {
       ],
     },
   },
+  "openai-retirements": {
+    ru: {
+      headers: ["Модель", "Что делает", "Отключение", "На что перешли"],
+      rows: [
+        ["dall-e-3", "Картинки", "12 мая 2026", "gpt-image-2.6-flare"],
+        ["o3", "Рассуждения", "11 декабря 2026", "GPT-6 Sol"],
+        ["tts-1, tts-1-hd, gpt-4o-mini-tts", "Озвучка", "6 января 2027", "gpt-audio-1.5"],
+        ["GPT-4o, GPT-4.1 и их mini-версии", "Чат, чтение чеков", "14 января 2027", "GPT-6 Luna или Sol"],
+        ["whisper-1, gpt-4o-transcribe", "Распознавание речи", "26 февраля 2027", "gpt-transcribe"],
+      ],
+    },
+    en: {
+      headers: ["Model", "What it does", "Shutdown", "What we moved to"],
+      rows: [
+        ["dall-e-3", "Images", "12 May 2026", "gpt-image-2.6-flare"],
+        ["o3", "Reasoning", "11 December 2026", "GPT-6 Sol"],
+        ["tts-1, tts-1-hd, gpt-4o-mini-tts", "Speech", "6 January 2027", "gpt-audio-1.5"],
+        ["GPT-4o, GPT-4.1 and their mini versions", "Chat, reading receipts", "14 January 2027", "GPT-6 Luna or Sol"],
+        ["whisper-1, gpt-4o-transcribe", "Transcription", "26 February 2027", "gpt-transcribe"],
+      ],
+    },
+    pl: {
+      headers: ["Model", "Do czego służy", "Wyłączenie", "Na co przeszliśmy"],
+      rows: [
+        ["dall-e-3", "Obrazy", "12 maja 2026", "gpt-image-2.6-flare"],
+        ["o3", "Rozumowanie", "11 grudnia 2026", "GPT-6 Sol"],
+        ["tts-1, tts-1-hd, gpt-4o-mini-tts", "Synteza mowy", "6 stycznia 2027", "gpt-audio-1.5"],
+        ["GPT-4o, GPT-4.1 i ich wersje mini", "Czat, odczyt paragonów", "14 stycznia 2027", "GPT-6 Luna lub Sol"],
+        ["whisper-1, gpt-4o-transcribe", "Transkrypcja", "26 lutego 2027", "gpt-transcribe"],
+      ],
+    },
+  },
+  "gpt6-own-evals": {
+    ru: {
+      headers: ["Задача", "Старая модель", "GPT-6 Luna", "GPT-6 Sol"],
+      rows: [
+        ["AI Budget: сумма позиций длинного чека сошлась с итогом", "13/24 (GPT-4.1)", "24/24", "22/24"],
+        ["AI Budget: чат выбрал верный инструмент", "19/20 (GPT-4o)", "60/60", "19/20"],
+        ["eKsięgowy AI: ответ агента соответствует ожидаемому", "34/34 (GPT-4o)", "33/34", "34/34"],
+        ["eMarketing AI: чат выбрал верного агента", "21/24 (GPT-4o)", "24/24", "22/24"],
+      ],
+    },
+    en: {
+      headers: ["Task", "Old model", "GPT-6 Luna", "GPT-6 Sol"],
+      rows: [
+        ["AI Budżet: items on a long receipt add up to the total", "13/24 (GPT-4.1)", "24/24", "22/24"],
+        ["AI Budżet: chat picks the right tool", "19/20 (GPT-4o)", "60/60", "19/20"],
+        ["eKsięgowy AI: agent answers as expected", "34/34 (GPT-4o)", "33/34", "34/34"],
+        ["eMarketing AI: chat picks the right agent", "21/24 (GPT-4o)", "24/24", "22/24"],
+      ],
+    },
+    pl: {
+      headers: ["Zadanie", "Stary model", "GPT-6 Luna", "GPT-6 Sol"],
+      rows: [
+        ["AI Budżet: pozycje długiego paragonu zgadzają się z sumą", "13/24 (GPT-4.1)", "24/24", "22/24"],
+        ["AI Budżet: czat wybrał właściwe narzędzie", "19/20 (GPT-4o)", "60/60", "19/20"],
+        ["eKsięgowy AI: odpowiedź agenta zgodna z oczekiwaną", "34/34 (GPT-4o)", "33/34", "34/34"],
+        ["eMarketing AI: czat wybrał właściwego agenta", "21/24 (GPT-4o)", "24/24", "22/24"],
+      ],
+    },
+  },
 };

@@ -85,6 +85,7 @@ export default defineConfig({
                 aiBudgetChatChartsModelNeverSeesAmountsArticle: resolve(__dirname, "blog/ai-budget-chat-charts-model-never-sees-amounts/index.html"),
                 eksiegowyAiGooglePlayTwaAlternativeBillingArticle: resolve(__dirname, "blog/eksiegowy-ai-google-play-twa-alternative-billing/index.html"),
                 unhobblingClaudeCodeHarnessTwoProjectsArticle: resolve(__dirname, "blog/unhobbling-claude-code-harness-two-projects/index.html"),
+                openaiModelRetirementGpt6MigrationArticle: resolve(__dirname, "blog/openai-model-retirement-gpt-6-migration/index.html"),
             },
         },
     },
