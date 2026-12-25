@@ -24,6 +24,7 @@
   import { annotateGlossary, type GlossaryEntry, type GlossaryPart } from '../services/glossaryTerms';
   import glossary from '../data/glossary.json';
   import GlossaryTerm from './GlossaryTerm.svelte';
+  import ResumeReadingBanner from './ResumeReadingBanner.svelte';
   import ArticleLanguageChips from './ArticleLanguageChips.svelte';
   import { resolveContentLanguage } from '../services/articleLanguages';
 
@@ -513,6 +514,9 @@
     </div>
   </div>
 </article>
+{#if showToc}
+  <ResumeReadingBanner {slug} {lang} articleEl={articleBodyEl} headings={tocHeadings} />
+{/if}
 {#if lightbox}
   <ImageLightbox src={lightbox.src} alt={lightbox.alt} onClose={() => (lightbox = null)} />
 {/if}

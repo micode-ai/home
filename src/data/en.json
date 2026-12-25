@@ -375,7 +375,7 @@
             "rights": "Your rights",
             "rightsText": "Right of access, rectification, erasure, restriction of processing, data portability, withdrawal of consent, and the right to lodge a complaint with the supervisory authority.",
             "cookies": "Cookies",
-            "cookiesText": "This site may use Google Analytics for traffic analysis. Google Analytics uses cookies. You may decline consent at first visit or via your browser settings.",
+            "cookiesText": "This site may use Google Analytics for traffic analysis. Google Analytics uses cookies. You may decline consent at first visit or via your browser settings. The site also remembers in your browser where you stopped reading a long article (for up to 30 days); this is not sent anywhere.",
             "contactTitle": "Data protection contact",
             "contactText": "development@mi-code.pl",
             "close": "Close"
@@ -435,6 +435,7 @@
         "languages": { "label": "Available languages", "unavailable": "Not translated into this language", "fallbackNotice": "This article is not yet available in your language — showing the {lang} version." },
         "code": { "copy": "Copy code", "copied": "Code copied", "copyFailed": "Couldn't copy code" },
         "relatedArticles": "Related articles",
+        "resume": {"label":"Continue reading","prompt":"Continue from “{section}” ({percent}%)","promptIntro":"Continue where you left off ({percent}%)","jump":"Jump","dismiss":"Dismiss"},
         "tableOfContents": "On this page",
         "articleNotFound": "Article not found.",
         "readingTime": "~{min} min read",

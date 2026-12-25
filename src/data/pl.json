@@ -361,7 +361,7 @@
       "rights": "Prawa użytkownika",
       "rightsText": "Prawo dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych, wycofania zgody oraz wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych (UODO).",
       "cookies": "Pliki cookie",
-      "cookiesText": "Strona może używać Google Analytics do analizy ruchu. Google Analytics stosuje pliki cookie. Możesz odmówić zgody na ich użycie przy pierwszej wizycie lub w ustawieniach przeglądarki.",
+      "cookiesText": "Strona może używać Google Analytics do analizy ruchu. Google Analytics stosuje pliki cookie. Możesz odmówić zgody na ich użycie przy pierwszej wizycie lub w ustawieniach przeglądarki. Strona zapamiętuje też w Twojej przeglądarce, w którym miejscu długiego artykułu przerwano czytanie (maksymalnie przez 30 dni); ta informacja nie jest nigdzie wysyłana.",
       "contactTitle": "Kontakt w sprawach danych",
       "contactText": "development@mi-code.pl",
       "close": "Zamknij"
@@ -421,6 +421,7 @@
     "languages": { "label": "Dostępne języki", "unavailable": "Brak tłumaczenia w tym języku", "fallbackNotice": "Ten artykuł nie jest jeszcze dostępny w wybranym języku — pokazujemy wersję: {lang}." },
     "code": { "copy": "Kopiuj kod", "copied": "Skopiowano kod", "copyFailed": "Nie udało się skopiować kodu" },
     "relatedArticles": "Powiązane artykuły",
+    "resume": {"label":"Kontynuacja czytania","prompt":"Czytaj dalej od „{section}” ({percent}%)","promptIntro":"Czytaj dalej od miejsca, w którym skończono ({percent}%)","jump":"Przejdź","dismiss":"Zamknij"},
     "tableOfContents": "Na tej stronie",
     "articleNotFound": "Artykuł nie znaleziony.",
     "readingTime": "~{min} min czytania",
