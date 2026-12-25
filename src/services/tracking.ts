@@ -30,6 +30,7 @@ export function pageType(pathname: string): string {
   if (first === 'products') return 'product';
   if (first === 'privacy-policy') return 'privacy';
   if (first === 'resources') return 'resources';
+  if (first === 'partners') return 'partners';
   return 'other';
 }
 

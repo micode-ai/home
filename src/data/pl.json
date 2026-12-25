@@ -326,7 +326,8 @@
     "about": "O firmie",
     "socialMedia": "Obserwuj nas",
     "glossary": "Słownik pojęć",
-    "press": "Materiały prasowe",
+    "partners": "Dla partnerów",
+        "press": "Materiały prasowe",
     "resources": "Szablony AI"
   },
   "glossary": {
@@ -529,6 +530,66 @@
     "articleMessage": "Dzień dobry! Po lekturze artykułu „{title}” chcę omówić podobny projekt: ",
     "productMessage": "Dzień dobry! Interesuje mnie {name} — chcę omówić wdrożenie: "
   },
+    "partners": {
+        "title": "Współpraca partnerska AI dla agencji i freelancerów",
+        "metaDesc": "Masz klienta z potrzebą AI? Poleć go nam, sprzedaj projekt pod własną marką lub zleć nam część prac. Trzy modele współpracy dla agencji i freelancerów.",
+        "intro": "Twoi klienci pytają o AI, a Ty nie budujesz takich rozwiązań samodzielnie? Możesz ich polecić, sprzedać projekt pod własną marką albo zlecić nam część prac.",
+        "cta": "Opisz swoją sytuację",
+        "modelsTitle": "Trzy modele współpracy",
+        "faqTitle": "Częste pytania",
+        "models": {
+            "referral": {
+                "title": "Polecenie",
+                "how": "Kontaktujesz nas z klientem. Dalej to my ustalamy zakres, wyceniamy i realizujemy projekt.",
+                "fit": "Dla tych, którzy nie chcą prowadzić projektu."
+            },
+            "whiteLabel": {
+                "title": "White-label",
+                "how": "Projekt sprzedajesz i prowadzisz pod własną marką, a my budujemy część AI w tle.",
+                "fit": "Dla agencji, które chcą zachować relację z klientem."
+            },
+            "subcontract": {
+                "title": "Podwykonawstwo",
+                "how": "Prowadzisz większy projekt i zlecasz nam jego wydzielony element AI, np. agenta, integrację LLM lub automatyzację.",
+                "fit": "Dla zespołów, którym brakuje kompetencji AI."
+            }
+        },
+        "faq": {
+            "q1": "Jak szybko odpowiadacie?",
+            "a1": "Zwykle odpowiadamy w ciągu 1 dnia roboczego.",
+            "q2": "Jakie są warunki finansowe?",
+            "a2": "Nie publikujemy stawek ani prowizji. Warunki ustalamy z Tobą na piśmie przed rozpoczęciem jakichkolwiek prac.",
+            "q3": "Czy zawsze możecie przyjąć projekt?",
+            "a3": "Nie zawsze. Jesteśmy małym studiem, więc dostępność potwierdzamy dla każdego projektu i mówimy otwarcie, jeśli nie damy rady.",
+            "q4": "Kto rozmawia z klientem?",
+            "a4": "Zależy od modelu: przy poleceniu my, przy white-label Ty, a przy podwykonawstwie ustalamy to na początku.",
+            "q5": "Co z poufnością?",
+            "a5": "Nie wpisuj w formularzu nazw klientów ani danych poufnych. Jeśli przed podaniem szczegółów potrzebujesz NDA, napisz o tym."
+        },
+        "form": {
+            "title": "Zgłoszenie partnerskie",
+            "intro": "Kilka zdań wystarczy, żebyśmy ocenili, czy możemy pomóc.",
+            "messageHeading": "Zgłoszenie partnerskie",
+            "company": "Firma lub nazwa działalności",
+            "model": "Model współpracy",
+            "choose": "Wybierz…",
+            "models": {
+                "referral": "Polecenie",
+                "whiteLabel": "White-label",
+                "subcontract": "Podwykonawstwo",
+                "unsure": "Jeszcze nie wiem"
+            },
+            "clientTypes": "Jakich masz klientów?",
+            "projectExample": "Przykładowy projekt",
+            "send": "Wyślij zgłoszenie",
+            "sending": "Wysyłanie…",
+            "success": "Dziękujemy! Zgłoszenie dotarło, odezwiemy się e-mailem.",
+            "errors": {
+                "required": "Uzupełnij to pole",
+                "choiceRequired": "Wybierz opcję"
+            }
+        }
+    },
     "resources": {
         "title": "Darmowe szablony i checklisty AI",
         "metaDesc": "Darmowe szablony do pobrania: brief projektu AI, checklista wyboru dostawcy i checklista gotowości danych. Bez rejestracji.",

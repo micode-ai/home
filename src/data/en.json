@@ -340,6 +340,7 @@
         "about": "About us",
         "socialMedia": "Follow us",
         "glossary": "Glossary",
+        "partners": "For partners",
         "press": "Press kit",
         "resources": "AI templates"
     },
@@ -542,6 +543,66 @@
         "button": "Discuss your project",
         "articleMessage": "Hi! After reading \"{title}\" I would like to discuss a similar project: ",
         "productMessage": "Hi! I am interested in {name} and would like to discuss implementation: "
+    },
+    "partners": {
+        "title": "AI partner program for agencies and freelancers",
+        "metaDesc": "Have a client who needs AI? Refer them, sell the project under your own brand, or subcontract part of the work to us. Three models for agencies and freelancers.",
+        "intro": "Your clients ask about AI, but you do not build it yourself? Refer them to us, sell the project under your own brand, or subcontract part of the work.",
+        "cta": "Tell us about your case",
+        "modelsTitle": "Three ways to work together",
+        "faqTitle": "Frequently asked questions",
+        "models": {
+            "referral": {
+                "title": "Referral",
+                "how": "You introduce us to the client. From there we scope, quote and deliver the project.",
+                "fit": "For those who do not want to run the project."
+            },
+            "whiteLabel": {
+                "title": "White-label",
+                "how": "You sell and run the project under your own brand, and we build the AI part behind the scenes.",
+                "fit": "For agencies that want to keep the client relationship."
+            },
+            "subcontract": {
+                "title": "Subcontract",
+                "how": "You lead a larger project and hand us a defined AI part of it, such as an agent, an LLM integration or an automation.",
+                "fit": "For teams that lack AI skills."
+            }
+        },
+        "faq": {
+            "q1": "How quickly do you reply?",
+            "a1": "We typically respond within 1 business day.",
+            "q2": "What are the commercial terms?",
+            "a2": "We do not publish rates or commissions. We agree the terms with you in writing before any work starts.",
+            "q3": "Can you always take a project on?",
+            "a3": "Not always. We are a small studio, so we confirm availability for each project and tell you plainly if we cannot do it.",
+            "q4": "Who talks to the client?",
+            "a4": "It depends on the model: we do for referrals, you do for white-label, and for subcontracting we agree it at the start.",
+            "q5": "What about confidentiality?",
+            "a5": "Please leave client names and confidential data out of the form. If you need an NDA before sharing details, tell us."
+        },
+        "form": {
+            "title": "Partner inquiry",
+            "intro": "A few sentences are enough for us to see whether we can help.",
+            "messageHeading": "Partner inquiry",
+            "company": "Company or business name",
+            "model": "Collaboration model",
+            "choose": "Choose…",
+            "models": {
+                "referral": "Referral",
+                "whiteLabel": "White-label",
+                "subcontract": "Subcontract",
+                "unsure": "Not sure yet"
+            },
+            "clientTypes": "What kind of clients do you have?",
+            "projectExample": "An example project",
+            "send": "Send inquiry",
+            "sending": "Sending…",
+            "success": "Thank you! Your inquiry has arrived and we will reply by e-mail.",
+            "errors": {
+                "required": "Please fill in this field",
+                "choiceRequired": "Please choose an option"
+            }
+        }
     },
     "resources": {
         "title": "Free AI templates and checklists",
