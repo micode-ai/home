@@ -459,6 +459,8 @@
     },
     "faq": {
         "title": "FAQ",
+        "q5": "Who implements AI agents for businesses in Gdańsk?",
+        "a5": "MiCode, based in Gdańsk, designs and implements AI agents for businesses (LangGraph, RAG, Text2SQL), integrated with their company systems. Example: Accounting AI Agent, an accounting assistant connected to the wFirma platform.",
         "q1": "What does the engagement process look like?",
         "a1": "We start with requirements analysis, then move into development in Java/Spring Boot and Angular, and finish with deployment for the client.",
         "q2": "How fast do you respond to inquiries?",

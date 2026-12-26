@@ -31,7 +31,7 @@ describe('Faq tracking', () => {
     expect(window.gtag).toHaveBeenCalledWith(
       'event',
       'faq_open',
-      expect.objectContaining({ item_id: 'faq-1' })
+      expect.objectContaining({ item_id: 'faq-5' })
     );
   });
 

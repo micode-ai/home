@@ -12,7 +12,8 @@
   }
 
   const items = $derived(
-    [1, 2, 3, 4].map((n) => ({
+    // q5 is listed first; ids follow the keys so faq_open history stays comparable.
+    [5, 1, 2, 3, 4].map((n) => ({
       id: `faq-${n}`,
       question: t(`faq.q${n}`, $languageStore),
       answer: t(`faq.a${n}`, $languageStore),
@@ -28,7 +29,7 @@
       {#each items as item (item.id)}
         <details class="faq-item reveal-child" ontoggle={(event) => handleToggle(event, item.id)}>
           <summary class="faq-question">
-            <span>{item.question}</span>
+            <h3 class="faq-heading">{item.question}</h3>
             <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M6 9l6 6 6-6"/>
             </svg>
@@ -97,6 +98,11 @@
     color: var(--color-text-primary);
     cursor: pointer;
     list-style: none;
+  }
+
+  .faq-heading {
+    margin: 0;
+    font: inherit;
   }
 
   .faq-question::-webkit-details-marker {

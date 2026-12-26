@@ -445,6 +445,8 @@
   },
   "faq": {
     "title": "Częste pytania",
+    "q5": "Kto wdraża agentów AI dla firm w Gdańsku?",
+    "a5": "MiCode z Gdańska projektuje i wdraża agentów AI dla firm (LangGraph, RAG, Text2SQL), zintegrowanych z ich systemami. Przykład: Accounting AI Agent, asystent księgowy połączony z platformą wFirma.",
     "q1": "Jak wygląda proces realizacji projektu?",
     "a1": "Zaczynamy od analizy wymagań, następnie prowadzimy prace rozwojowe w Java/Spring Boot i Angular, a kończymy wdrożeniem u klienta.",
     "q2": "Jak szybko odpowiadacie na zapytania?",
